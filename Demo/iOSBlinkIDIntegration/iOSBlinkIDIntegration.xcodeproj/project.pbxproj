@@ -8,34 +8,14 @@
 
 /* Begin PBXBuildFile section */
 		579853EB6EC9B3111CE71C61 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 230DC50C27BCFE4F14EA5C7B /* ViewController.swift */; };
-		645897CF549FB3331A804A8A /* BlinkIDUX in Embed Frameworks */ = {isa = PBXBuildFile; productRef = 5371CCC76081363C8BFC9277 /* BlinkIDUX */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		84739CB51DB201DC2DFF7E08 /* BDIdentityVerification.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 4F1BDA7EC0C7B16BD183CB31 /* BDIdentityVerification.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		90A0F680E59C208E181AB307 /* BDIdentityVerification.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4F1BDA7EC0C7B16BD183CB31 /* BDIdentityVerification.xcframework */; };
 		9BBC1E8C81CB525E75A7A46E /* VerificationScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03E3D49C8339FE5511F82415 /* VerificationScreen.swift */; };
 		A54C8C0DECAAF11B497BE23C /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = EEDE7A6A3534C1CEE3020377 /* InfoPlist.strings */; };
-		B0B5B426F28F29A83EF47D7A /* Amplify in Frameworks */ = {isa = PBXBuildFile; productRef = 183C0C6B1E75536F2644F6CF /* Amplify */; };
 		B24EFF0CB54CE9DED78E45E8 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 7013F4DCCA007D9C5EDD3D07 /* Localizable.strings */; };
 		BF1BEADC072F8B61317F8889 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C684CEECC7DEC22EE603B4A6 /* SceneDelegate.swift */; };
 		C56A83E1AA72A448E67E4DB8 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8F3C6245D9C836F6E1FD202 /* AppDelegate.swift */; };
-		CA515E19457E2535F64DA78F /* BlinkIDUX in Frameworks */ = {isa = PBXBuildFile; productRef = 5371CCC76081363C8BFC9277 /* BlinkIDUX */; };
-		CFB6D2B608BC7C1BDF4F2310 /* FaceLiveness in Frameworks */ = {isa = PBXBuildFile; productRef = 9D9A4E7FDB4A8127AE969CE5 /* FaceLiveness */; };
+		EC737727038AA095EDA62C27 /* BDIdentityVerification in Frameworks */ = {isa = PBXBuildFile; productRef = B79C5231CCEF0985261931CC /* BDIdentityVerification */; };
 		FE383F5899FB5FC35368C250 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FA5DEC51060B43A177E50B37 /* Foundation.framework */; };
 /* End PBXBuildFile section */
-
-/* Begin PBXCopyFilesBuildPhase section */
-		016C18B4619A5C6F8A0CB051 /* Embed Frameworks */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 10;
-			files = (
-				84739CB51DB201DC2DFF7E08 /* BDIdentityVerification.xcframework in Embed Frameworks */,
-				645897CF549FB3331A804A8A /* BlinkIDUX in Embed Frameworks */,
-			);
-			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		03E3D49C8339FE5511F82415 /* VerificationScreen.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VerificationScreen.swift; sourceTree = "<group>"; };
@@ -43,7 +23,6 @@
 		230DC50C27BCFE4F14EA5C7B /* ViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		347E71954E0D9896FD476F3B /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		4AA5C088C54BB0222A9BF28C /* en */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
-		4F1BDA7EC0C7B16BD183CB31 /* BDIdentityVerification.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; name = BDIdentityVerification.xcframework; path = ../../BDIdentityVerification.xcframework; sourceTree = "<group>"; };
 		539C4B5A0EDF97582ACC9478 /* es-419 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = "es-419"; path = "es-419.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		64527ED5ED4E01C7189FD7CF /* es */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
 		6990CDCD9C4BFD6A3E43FA48 /* iOSBlinkIDIntegration.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = iOSBlinkIDIntegration.app; path = iOSBlinkIDIntegration.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -59,10 +38,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				FE383F5899FB5FC35368C250 /* Foundation.framework in Frameworks */,
-				90A0F680E59C208E181AB307 /* BDIdentityVerification.xcframework in Frameworks */,
-				B0B5B426F28F29A83EF47D7A /* Amplify in Frameworks */,
-				CFB6D2B608BC7C1BDF4F2310 /* FaceLiveness in Frameworks */,
-				CA515E19457E2535F64DA78F /* BlinkIDUX in Frameworks */,
+				EC737727038AA095EDA62C27 /* BDIdentityVerification in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -121,7 +97,6 @@
 		EA1B752EAB709A9AD76C65F1 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				4F1BDA7EC0C7B16BD183CB31 /* BDIdentityVerification.xcframework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -136,7 +111,6 @@
 				87EFF7EBEB8E1AFEF0CB04A4 /* Sources */,
 				02CE88FFCBE0872B5CEA3831 /* Frameworks */,
 				E5C25857C0DB32A39156CB25 /* Resources */,
-				016C18B4619A5C6F8A0CB051 /* Embed Frameworks */,
 				2B5B3BE8E55643D7FC9A9929 /* Copy local demo configuration */,
 			);
 			buildRules = (
@@ -145,9 +119,7 @@
 			);
 			name = iOSBlinkIDIntegration;
 			packageProductDependencies = (
-				183C0C6B1E75536F2644F6CF /* Amplify */,
-				9D9A4E7FDB4A8127AE969CE5 /* FaceLiveness */,
-				5371CCC76081363C8BFC9277 /* BlinkIDUX */,
+				B79C5231CCEF0985261931CC /* BDIdentityVerification */,
 			);
 			productName = iOSBlinkIDIntegration;
 			productReference = 6990CDCD9C4BFD6A3E43FA48 /* iOSBlinkIDIntegration.app */;
@@ -173,9 +145,7 @@
 			mainGroup = 2E70AFE0624DFB0008005D90;
 			minimizedProjectReferenceProxies = 0;
 			packageReferences = (
-				8EE941FD4723105292129231 /* XCRemoteSwiftPackageReference "amplify-swift" */,
-				069F8EABA24CBD0E975D9C41 /* XCRemoteSwiftPackageReference "amplify-ui-swift-liveness" */,
-				A11DF350FDD9B6FA90345E51 /* XCRemoteSwiftPackageReference "blinkid-ios" */,
+				6ED8CBB2E850C5D8777E3091 /* XCRemoteSwiftPackageReference "BecomeDigitalSDKAutoCaptureOCR-iOS" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 135CC21F0FC10057932A5952 /* Products */;
@@ -436,47 +406,21 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		069F8EABA24CBD0E975D9C41 /* XCRemoteSwiftPackageReference "amplify-ui-swift-liveness" */ = {
+		6ED8CBB2E850C5D8777E3091 /* XCRemoteSwiftPackageReference "BecomeDigitalSDKAutoCaptureOCR-iOS" */ = {
 			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/aws-amplify/amplify-ui-swift-liveness";
+			repositoryURL = "https://github.com/Becomedigital/BecomeDigitalSDKAutoCaptureOCR-iOS";
 			requirement = {
 				kind = exactVersion;
-				version = 1.4.4;
-			};
-		};
-		8EE941FD4723105292129231 /* XCRemoteSwiftPackageReference "amplify-swift" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/aws-amplify/amplify-swift";
-			requirement = {
-				kind = exactVersion;
-				version = 2.53.3;
-			};
-		};
-		A11DF350FDD9B6FA90345E51 /* XCRemoteSwiftPackageReference "blinkid-ios" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/microblink/blinkid-ios";
-			requirement = {
-				kind = exactVersion;
-				version = 8002.0.2;
+				version = 5.3.4;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		183C0C6B1E75536F2644F6CF /* Amplify */ = {
+		B79C5231CCEF0985261931CC /* BDIdentityVerification */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 8EE941FD4723105292129231 /* XCRemoteSwiftPackageReference "amplify-swift" */;
-			productName = Amplify;
-		};
-		5371CCC76081363C8BFC9277 /* BlinkIDUX */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = A11DF350FDD9B6FA90345E51 /* XCRemoteSwiftPackageReference "blinkid-ios" */;
-			productName = BlinkIDUX;
-		};
-		9D9A4E7FDB4A8127AE969CE5 /* FaceLiveness */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 069F8EABA24CBD0E975D9C41 /* XCRemoteSwiftPackageReference "amplify-ui-swift-liveness" */;
-			productName = FaceLiveness;
+			package = 6ED8CBB2E850C5D8777E3091 /* XCRemoteSwiftPackageReference "BecomeDigitalSDKAutoCaptureOCR-iOS" */;
+			productName = BDIdentityVerification;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

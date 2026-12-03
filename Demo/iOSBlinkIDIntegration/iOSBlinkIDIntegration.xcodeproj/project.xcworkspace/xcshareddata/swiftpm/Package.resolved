@@ -1,5 +1,5 @@
 {
-  "originHash" : "bcc025dee1a4e8cd2d3a92d55eab4700ba51986ef17bf68811ec7a32681b46a1",
+  "originHash" : "e229fcf2e7616e2eeb2351e630de8361af64bc711b99f8aaa54c9cd04b6f4da0",
   "pins" : [
     {
       "identity" : "amplify-swift",
@@ -56,9 +56,18 @@
       }
     },
     {
+      "identity" : "becomedigitalsdkautocaptureocr-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Becomedigital/BecomeDigitalSDKAutoCaptureOCR-iOS",
+      "state" : {
+        "revision" : "559f4f5c75e130a9121d2f45418319b7eaeb06de",
+        "version" : "5.3.4"
+      }
+    },
+    {
       "identity" : "blinkid-ios",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/microblink/blinkid-ios",
+      "location" : "https://github.com/microblink/blinkid-ios.git",
       "state" : {
         "revision" : "b75582643418ecbf94220654f0319281efca0fa9",
         "version" : "8002.0.2"

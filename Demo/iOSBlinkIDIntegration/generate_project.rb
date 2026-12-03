@@ -24,38 +24,17 @@ app.new_file('Info.plist')
   target.resources_build_phase.add_file_reference(group)
 end
 
-frameworks = project.main_group.new_group('Frameworks')
-framework = frameworks.new_file('../../BDIdentityVerification.xcframework')
-target.frameworks_build_phase.add_file_reference(framework)
-embed = target.new_copy_files_build_phase('Embed Frameworks')
-embed.dst_subfolder_spec = '10'
-embed_file = embed.add_file_reference(framework)
-embed_file.settings = { 'ATTRIBUTES' => %w[CodeSignOnCopy RemoveHeadersOnCopy] }
-
-packages = {
-  'https://github.com/aws-amplify/amplify-swift' => ['2.53.3', 'Amplify'],
-  'https://github.com/aws-amplify/amplify-ui-swift-liveness' => ['1.4.4', 'FaceLiveness'],
-  'https://github.com/microblink/blinkid-ios' => ['8002.0.2', 'BlinkIDUX']
-}
-packages.each do |url, (version, product_name)|
-  reference = project.new(Xcodeproj::Project::Object::XCRemoteSwiftPackageReference)
-  reference.repositoryURL = url
-  reference.requirement = { 'kind' => 'exactVersion', 'version' => version }
-  project.root_object.package_references << reference
-  product = project.new(Xcodeproj::Project::Object::XCSwiftPackageProductDependency)
-  product.package = reference
-  product.product_name = product_name
-  target.package_product_dependencies << product
-  build_file = project.new(Xcodeproj::Project::Object::PBXBuildFile)
-  build_file.product_ref = product
-  target.frameworks_build_phase.files << build_file
-  if product_name == 'BlinkIDUX'
-    embedded = project.new(Xcodeproj::Project::Object::PBXBuildFile)
-    embedded.product_ref = product
-    embedded.settings = { 'ATTRIBUTES' => %w[CodeSignOnCopy RemoveHeadersOnCopy] }
-    embed.files << embedded
-  end
-end
+reference = project.new(Xcodeproj::Project::Object::XCRemoteSwiftPackageReference)
+reference.repositoryURL = 'https://github.com/Becomedigital/BecomeDigitalSDKAutoCaptureOCR-iOS'
+reference.requirement = { 'kind' => 'exactVersion', 'version' => '5.3.4' }
+project.root_object.package_references << reference
+product = project.new(Xcodeproj::Project::Object::XCSwiftPackageProductDependency)
+product.package = reference
+product.product_name = 'BDIdentityVerification'
+target.package_product_dependencies << product
+build_file = project.new(Xcodeproj::Project::Object::PBXBuildFile)
+build_file.product_ref = product
+target.frameworks_build_phase.files << build_file
 
 local_configuration = target.new_shell_script_build_phase('Copy local demo configuration')
 local_configuration.always_out_of_date = '1'
