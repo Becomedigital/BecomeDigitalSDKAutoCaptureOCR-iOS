@@ -1,5 +1,16 @@
 # Cambios de la SDK
 
+## 5.3.5-rc.2 — 2026-12-02
+
+### Novedades
+
+- Los errores que finalizan la verificación incluyen un código que la aplicación puede usar para decidir cómo responder. También se informa el código del servicio y el estado HTTP cuando están disponibles.
+- La aplicación puede identificar por código cuando la persona cancela la verificación.
+
+### Correcciones
+
+- Los colores personalizados de ocho dígitos conservan el tono y la transparencia configurados para el contrato.
+
 ## 5.3.4 — 2026-11-27
 
 ### Cambios
