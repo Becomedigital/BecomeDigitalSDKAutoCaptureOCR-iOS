@@ -6,6 +6,17 @@ Los títulos, instrucciones, consentimiento, selección de país y documento, in
 
 Los archivos locales son opcionales para las instrucciones de captura, prueba de vida y mensajes de carga o conexión que se describen aquí. Agrega únicamente las claves que quieras personalizar. Si conservas personalizaciones locales antiguas del recorrido, revísalas para evitar que impidan aplicar cambios posteriores del contrato.
 
+## Política de tratamiento de datos
+
+Desde `5.3.5-rc.7`, la política admite títulos, listas, énfasis, enlaces y tablas en Markdown. Si necesitas adaptar el texto de tu aplicación, incluye únicamente las claves necesarias en el archivo `Localizable.strings` de cada idioma. Las claves locales tienen prioridad sobre los textos del contrato.
+
+| Clave | Uso |
+| --- | --- |
+| `atdp.policy` | Texto completo de la política. También se admite la clave anterior `atdp.markdown`. |
+| `atdp.shortPolicy` | Resumen para la presentación en ventana. Conserva un enlace como `[Consultar la política](#atdp)` para abrir el contenido completo. |
+
+Si el resumen no incluye el enlace, se muestra directamente la política completa. Con aceptación obligatoria, la persona debe marcar la casilla para continuar. Al cambiar una política, comprueba en cada idioma el formato del texto y que el enlace permita consultarla.
+
 ## Claves admitidas
 
 | Función | Prefijo de las claves |
