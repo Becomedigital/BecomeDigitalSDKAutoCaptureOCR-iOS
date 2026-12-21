@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+// swift-compiler-version: Apple Swift version 6.4.4 effective-5.10 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)
 // swift-module-flags: -target x86_64-apple-ios16.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name BDIdentityVerification
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.4
 import AVFoundation
 import BlinkID
 import CoreData
@@ -45,6 +45,11 @@ extension UIKit::UIImage {
 public protocol BDIVDelegate : AnyObject, Swift::Sendable {
   func BDIVResponseSuccess(bdivResult: BDIdentityVerification::BDIdentityVerificationResponse)
   func BDIVResponseError(error: Swift::String)
+  func BDIVResponseError(error: BDIdentityVerification::BDIdentityVerificationResponse)
+}
+extension BDIdentityVerification::BDIVDelegate {
+  public func BDIVResponseError(error: Swift::String)
+  public func BDIVResponseError(error: BDIdentityVerification::BDIdentityVerificationResponse)
 }
 @_hasMissingDesignatedInitializers final public class Logger {
   public static let shared: BDIdentityVerification::Logger
@@ -94,6 +99,15 @@ extension BDIdentityVerification::Countries {
   @_Concurrency::MainActor @preconcurrency final public func setup(contentView: UIKit::UIView)
   @objc deinit
 }
+public struct BDIVError : Swift::Codable, Swift::Error, Swift::Equatable {
+  public let code: Swift::String
+  public let serviceCode: Swift::String?
+  public let httpStatus: Swift::Int?
+  public let supportCode: Swift::String?
+  public static func == (a: BDIdentityVerification::BDIVError, b: BDIdentityVerification::BDIVError) -> Swift::Bool
+  public func encode(to encoder: any Swift::Encoder) throws
+  public init(from decoder: any Swift::Decoder) throws
+}
 public struct BDIVOnboardingResult : Swift::Codable {
   public let code: Swift::Int?
   public let message: Swift::String?
@@ -131,6 +145,12 @@ public struct BDIdentityVerificationResponse {
   public var onboarding: BDIdentityVerification::BDIVOnboardingResult?
   public var authentication: BDIdentityVerification::BDIVAuthenticationResult?
   public var verification: BDIdentityVerification::BDIVVerificationResult?
+  public var error: BDIdentityVerification::BDIVError? {
+    get
+  }
+  public var errorCode: Swift::String? {
+    get
+  }
   public init()
   public func toJson() -> Swift::String?
 }
@@ -152,6 +172,7 @@ public struct BDIVConfig {
       get
     }
   }
+  public init(jwt: Swift::String, contractId: Swift::String, country: Swift::String? = nil, docType: Swift::String?, userId: Swift::String, performVerificationCheck: Swift::Bool = true, flow: BDIdentityVerification::BDIVConfig.BDIdentityVerification::Flow = .Onboarding, pollingMaxAttempts: Swift::Int = 0, pollingTimeout: Foundation::TimeInterval = 2, debugLogsEnabled: Swift::Bool = false, preventScreenCapture: Swift::Bool = false, state: Swift::String? = nil, nationalIdType: Swift::String? = nil, nationalIdTypeChoices: [Swift::String] = [], documentNumber: Swift::String? = nil, themeMode: BDIdentityVerification::BDIVConfig.BDIdentityVerification::ThemeMode = .system)
   public init(jwt: Swift::String, contractId: Swift::String, documenTypes: [BDIdentityVerification::DocumentType], userId: Swift::String, performVerificationCheck: Swift::Bool = true, flow: BDIdentityVerification::BDIVConfig.BDIdentityVerification::Flow = .Onboarding, pollingMaxAttempts: Swift::Int = 0, pollingTimeout: Foundation::TimeInterval = 2, debugLogsEnabled: Swift::Bool = false, preventScreenCapture: Swift::Bool = false, country: Swift::String? = nil, state: Swift::String? = nil, nationalIdType: Swift::String? = nil, nationalIdTypeChoices: [Swift::String] = [], documentNumber: Swift::String? = nil, themeMode: BDIdentityVerification::BDIVConfig.BDIdentityVerification::ThemeMode = .system)
   @available(*, deprecated, message: "Obtain a JWT on your backend and use BDIVConfig(jwt: jwt, contractId: contractId, documenTypes: documentTypes, userId: userId).")
   public init(clienId: Swift::String, clientSecret: Swift::String, contractId: Swift::String, documenTypes: [BDIdentityVerification::DocumentType], userId: Swift::String, performVerificationCheck: Swift::Bool = true, flow: BDIdentityVerification::BDIVConfig.BDIdentityVerification::Flow = .Onboarding, pollingMaxAttempts: Swift::Int = 0, pollingTimeout: Foundation::TimeInterval = 2, debugLogsEnabled: Swift::Bool = false, preventScreenCapture: Swift::Bool = false, country: Swift::String? = nil, state: Swift::String? = nil, nationalIdType: Swift::String? = nil, nationalIdTypeChoices: [Swift::String] = [], documentNumber: Swift::String? = nil, themeMode: BDIdentityVerification::BDIVConfig.BDIdentityVerification::ThemeMode = .system)
@@ -202,6 +223,8 @@ public enum DocumentType : Swift::String {
 }
 public class BecomeDigitalSDK {
   public init(bdivConfig: BDIdentityVerification::BDIVConfig, delegate: any BDIdentityVerification::BDIVDelegate)
+  public init(configuration: BDIdentityVerification::BDIVConfig)
+  @_Concurrency::MainActor public func start(from presenter: UIKit::UIViewController, completion: @escaping (BDIdentityVerification::BDIdentityVerificationResponse) -> Swift::Void)
   public func startVerification()
   @discardableResult
   public static func handleEventsForBackgroundURLSession(_ identifier: Swift::String, completionHandler: @escaping () -> Swift::Void) -> Swift::Bool

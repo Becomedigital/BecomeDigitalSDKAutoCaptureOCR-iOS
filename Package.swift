@@ -2,8 +2,8 @@
 import PackageDescription
 
 // Versión y checksum del artefacto de esta distribución.
-let artifactVersion = "5.3.4"
-let artifactChecksum = "ac61ebbef3760cfcf10d394d193de5f54d7d3ad14deeeaaaa1ff12baf3b86c5c"
+let artifactVersion = "5.3.5-rc.7"
+let artifactChecksum = "60b60fd12149e3cf304caaa8795cd29fa40de65cc8d0df38263400d66fb399c9"
 let artifactURL = "https://github.com/Becomedigital/BecomeDigitalSDKAutoCaptureOCR-iOS/releases/download/\(artifactVersion)/BDIdentityVerification-\(artifactVersion).xcframework.zip"
 
 let package = Package(

@@ -1,8 +1,19 @@
 {
-  "agregado": [],
-  "cambiado": [
-    "Se restablece el flujo anterior de inicio de la cámara durante la captura de documentos."
+  "agregado": [
+    "La aplicación puede indicar el país y el tipo de documento al iniciar la verificación. Se omite cada selector cuando hay una sola opción válida y los datos están completos.",
+    "Los mensajes de error de envío y consulta incluyen una referencia de soporte disponible en error.supportCode cuando la aplicación recibe el error.",
+    "El pie de pantalla muestra la versión instalada junto a Powered by Become Digital.",
+    "Se admiten ilustraciones personalizadas en la guía de documento, la guía de selfie, el resultado exitoso y la confirmación de salida."
   ],
-  "corregido": [],
+  "cambiado": [
+    "Se amplían las opciones de personalización de textos, colores y botones.",
+    "Si falla la validación del holograma, se pide una nueva foto en cada reintento hasta alcanzar el límite configurado.",
+    "La política de tratamiento de datos conserva el formato de los títulos, las listas y los enlaces. Se ajustan los espacios de las pantallas según la configuración."
+  ],
+  "corregido": [
+    "En la reverificación se comprueba la identidad antes de abrir la cámara y se permite repetir la selfie si la comparación falla.",
+    "Al revisar el reverso se muestra «Lado posterior».",
+    "Al repetir una captura se descarta el aviso anterior. La validación de la selfie diferencia un rechazo de una interrupción del servicio."
+  ],
   "retirado": []
 }
