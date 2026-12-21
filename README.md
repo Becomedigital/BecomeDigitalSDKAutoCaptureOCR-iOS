@@ -114,6 +114,10 @@ Los textos asignados al contrato se aplican sin agregar archivos de traducción 
 
 ## Recibir resultados y manejar la cancelación
 
+Desde `5.3.5-rc.8`, al completar el último paso requerido del registro, la SDK envía la información automáticamente. Ya no solicita pulsar «Enviar información» ni «Siguiente». Cuando recibas la respuesta, muestra en tu aplicación el estado correspondiente.
+
+Si activaste `performVerificationCheck`, la SDK espera el resultado según los límites configurados. Si lo desactivaste, la respuesta de creación indica que se recibió la solicitud. El registro aún puede estar en proceso. Ante una falla recuperable, la persona conserva la opción de reintentar.
+
 `BDIVResponseSuccess(bdivResult:)` entrega `BDIdentityVerificationResponse`, con `responseStatus`, `message` y los resultados opcionales del flujo:
 
 | Resultado | Campos públicos | Cómo utilizarlo |

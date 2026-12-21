@@ -55,6 +55,8 @@ Copia solo las entradas que vayas a personalizar. Conserva los marcadores de for
 
 ### Carga, progreso y conexión
 
+En `5.3.5-rc.8`, el indicador y el mensaje de progreso se muestran centrados entre el encabezado y el pie. Usa mensajes breves para facilitar la lectura en pantallas pequeñas. En `text_info_upload`, conserva `%d%%` para mostrar el porcentaje de envío.
+
 | Clave | Valor de referencia en español |
 | --- | --- |
 | `text_loader_init` | Iniciando… |
