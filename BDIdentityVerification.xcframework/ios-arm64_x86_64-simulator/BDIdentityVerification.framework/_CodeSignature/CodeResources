@@ -51,7 +51,7 @@
 		</data>
 		<key>Assets.car</key>
 		<data>
-		Dy4bTsBhDVhMPYaqBlV2rpHvGDA=
+		hQDdxrozeoNO4XKU++QeR0ReXuI=
 		</data>
 		<key>Fonts/Inter.ttf</key>
 		<data>
@@ -107,7 +107,7 @@
 		</data>
 		<key>Modules/BDIdentityVerification.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		8sgag3HytugjWeaQF+oRR44mOa4=
+		YGuYYZFkeFyx3goaGY6m5Xy2HSE=
 		</data>
 		<key>Modules/BDIdentityVerification.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -123,7 +123,7 @@
 		</data>
 		<key>Modules/BDIdentityVerification.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		8sgag3HytugjWeaQF+oRR44mOa4=
+		YGuYYZFkeFyx3goaGY6m5Xy2HSE=
 		</data>
 		<key>Modules/BDIdentityVerification.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -271,7 +271,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pmvDLwKFBr0VkiRxu5TYOAfRcrGqw7K82+3w9nJWMlM=
+			07JVKcvV7JlnicJw9Vh6bBNt4Yng2zpO7c+so0YzL9Q=
 			</data>
 		</dict>
 		<key>Fonts/Inter.ttf</key>
@@ -362,7 +362,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BxJdj+KqMwVbn/HlaqGUSpvNi7zltg9/nQ3GssFL1OI=
+			vLI5zQZz4IEnijQQ2g/O7q12PzmVxbmNArKWWFnxvbg=
 			</data>
 		</dict>
 		<key>Modules/BDIdentityVerification.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -390,7 +390,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BxJdj+KqMwVbn/HlaqGUSpvNi7zltg9/nQ3GssFL1OI=
+			vLI5zQZz4IEnijQQ2g/O7q12PzmVxbmNArKWWFnxvbg=
 			</data>
 		</dict>
 		<key>Modules/BDIdentityVerification.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
