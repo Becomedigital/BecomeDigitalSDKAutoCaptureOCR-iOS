@@ -317,6 +317,13 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "BDIdentityVerification"
+      },
+      {
+        "kind": "Import",
         "name": "SwiftUI",
         "printedName": "SwiftUI",
         "declKind": "Import",
@@ -9317,372 +9324,386 @@
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
+      "kind": "StringLiteral",
+      "offset": 551,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
+      "kind": "StringLiteral",
+      "offset": 592,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "Array",
-      "offset": 657,
+      "offset": 738,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 761,
+      "offset": 842,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "Array",
-      "offset": 803,
+      "offset": 884,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "Array",
-      "offset": 848,
+      "offset": 929,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 972,
+      "offset": 1053,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 1025,
+      "offset": 1106,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 1057,
+      "offset": 1138,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 1091,
+      "offset": 1172,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "BooleanLiteral",
-      "offset": 1123,
+      "offset": 1204,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "BooleanLiteral",
-      "offset": 1198,
+      "offset": 1279,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "BooleanLiteral",
-      "offset": 1222,
+      "offset": 1303,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "BooleanLiteral",
-      "offset": 1259,
+      "offset": 1340,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 1328,
+      "offset": 1409,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 1560,
+      "offset": 1641,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 1593,
+      "offset": 1674,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 1629,
+      "offset": 1710,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 1712,
+      "offset": 1793,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 1749,
+      "offset": 1830,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "BooleanLiteral",
-      "offset": 1781,
+      "offset": 1862,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 1829,
+      "offset": 1910,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "Dictionary",
-      "offset": 2357,
+      "offset": 2438,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 4089,
+      "offset": 4264,
       "length": 17,
       "value": "\"Buscar país...\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 4130,
+      "offset": 4305,
       "length": 16,
       "value": "\"Sin resultados\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 4168,
+      "offset": 4343,
       "length": 8,
       "value": "\"Cerrar\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 4308,
+      "offset": 4483,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 4328,
+      "offset": 4503,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "Array",
-      "offset": 4408,
+      "offset": 4583,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 4666,
+      "offset": 4841,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "BooleanLiteral",
-      "offset": 4717,
+      "offset": 4892,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 5958,
+      "offset": 6133,
       "length": 9,
       "value": "\"surface\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 5995,
+      "offset": 6170,
       "length": 9,
       "value": "\"#ffffff\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 6031,
+      "offset": 6206,
       "length": 9,
       "value": "\"#1e293b\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 7739,
+      "offset": 7914,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "BooleanLiteral",
-      "offset": 7756,
+      "offset": 7931,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 8291,
+      "offset": 8466,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "FloatLiteral",
-      "offset": 36440,
+      "offset": 39294,
       "length": 3,
       "value": "1.0"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 36446,
+      "offset": 39300,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 36617,
+      "offset": 39471,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 36661,
+      "offset": 39515,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 36666,
+      "offset": 39520,
       "length": 3,
       "value": "180"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 36715,
+      "offset": 39569,
       "length": 17,
       "value": "\"sdk_loader_ring\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 36805,
+      "offset": 39659,
       "length": 19,
       "value": "\"sdk_loader_arrows\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 36983,
+      "offset": 39837,
       "length": 3,
       "value": "120"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 36996,
+      "offset": 39850,
       "length": 3,
       "value": "102"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "BooleanLiteral",
-      "offset": 37040,
+      "offset": 39894,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "BooleanLiteral",
-      "offset": 37316,
+      "offset": 40170,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "BooleanLiteral",
-      "offset": 37478,
+      "offset": 40332,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 38094,
+      "offset": 40948,
       "length": 3,
       "value": "120"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 38107,
+      "offset": 40961,
       "length": 3,
       "value": "102"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "BooleanLiteral",
-      "offset": 45225,
+      "offset": 48079,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "StringLiteral",
-      "offset": 46493,
+      "offset": 49347,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "BooleanLiteral",
-      "offset": 52504,
+      "offset": 55358,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKScreen.swift",
       "kind": "Array",
-      "offset": 65195,
+      "offset": 68628,
       "length": 2,
       "value": "[]"
     },
@@ -9696,37 +9717,44 @@
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKBrandPolicy.swift",
       "kind": "StringLiteral",
-      "offset": 7415,
+      "offset": 7459,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKDashboardContent.swift",
       "kind": "BooleanLiteral",
-      "offset": 193,
+      "offset": 243,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKDashboardContent.swift",
       "kind": "Array",
-      "offset": 249,
+      "offset": 299,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKDashboardContent.swift",
       "kind": "BooleanLiteral",
-      "offset": 273,
+      "offset": 323,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKDashboardContent.swift",
       "kind": "Array",
-      "offset": 963,
+      "offset": 1116,
       "length": 2,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKDashboardContent.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4572,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/Declarative\/SDKDocumentPreviewGallery.swift",
@@ -16934,21 +16962,21 @@
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/UI\/SelfieCaptureAmplify\/View\/IntroductionCaptureLiveness\/IntroductionCaptureLivenessViewController.swift",
       "kind": "StringLiteral",
-      "offset": 11992,
+      "offset": 12114,
       "length": 62,
       "value": "\"https:\/\/verification-sdk.becomedigital.local\/liveness-result\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/UI\/SelfieCaptureAmplify\/View\/IntroductionCaptureLiveness\/IntroductionCaptureLivenessViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 12294,
+      "offset": 12416,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/UI\/SelfieCaptureAmplify\/View\/IntroductionCaptureLiveness\/IntroductionCaptureLivenessViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 12406,
+      "offset": 12528,
       "length": 5,
       "value": "false"
     },
@@ -17396,7 +17424,7 @@
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Extensions\/StringExtension.swift",
       "kind": "BooleanLiteral",
-      "offset": 8780,
+      "offset": 8967,
       "length": 4,
       "value": "true"
     },
@@ -17411,8 +17439,8 @@
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Extensions\/SDKDefaultTexts.swift",
       "kind": "StringLiteral",
       "offset": 286,
-      "length": 19272,
-      "value": "\"{\"intro\":{\"title\":\"\",\"header\":{\"reminder\":\"Recuerda que ...\",\"description\":\"Necesitamos validar tu identidad\"},\"welcome\":\"¡Bienvenido al portal de validación de identidad!\",\"body\":\"A continuación te guiaremos paso a paso para completar tu verificación. Durante el proceso, te pediremos la información necesaria para confirmar tu identidad. Sigue las instrucciones en pantalla y asegúrate de estar en un lugar bien iluminado.\",\"cta\":\"Iniciar\",\"ctaAriaLabel\":\"Iniciar proceso de verificación\",\"tipsLabel\":\"Instrucciones\",\"tips\":[]},\"atdp\":{\"title\":\"Política de Tratamiento de Datos\",\"subtitle\":\"Antes de continuar, necesitamos que aceptes los términos y condiciones.\",\"markdown\":\"Somos un encargado del tratamiento que presta servicios de verificación a terceros (responsables del tratamiento). La entidad con la que tienes tu relación es quien define las finalidades y los medios del tratamiento, y es la titular de la política de privacidad aplicable. Nosotros tratamos tus datos exclusivamente para prestar el servicio contratado y siguiendo instrucciones del responsable. Si deseas conocer en detalle la política de privacidad del responsable, consúltala con tu entidad.\\n\\nEste texto es informativo y no requiere aceptación expresa para continuar, salvo que tu contrato indique lo contrario.\",\"accept\":\"Acepto y continúo\",\"decline\":\"No acepto\",\"contentLabel\":\"Contenido del aviso de tratamiento de datos\",\"checkboxLabel\":\"Declaro que he leído y acepto la Política de Tratamiento de Datos para continuar.\"},\"contactValidation\":{\"title\":\"Información de contacto\",\"subtitle\":\"Necesitamos esta información como parte de tu proceso de verificación.\",\"phoneLabel\":\"Número de teléfono\",\"emailLabel\":\"Correo electrónico\",\"phonePlaceholder\":\"Ej: +34 600 123 456\",\"emailPlaceholder\":\"ejemplo@correo.com\",\"phoneHint\":\"Ingresa tu número de teléfono (mínimo 8 dígitos). El código de país es opcional.\",\"emailHint\":\"Ingresa tu correo electrónico.\",\"phoneError\":\"Ingresa un número de teléfono válido (mínimo 8 dígitos, solo números).\",\"emailError\":\"Ingresa un correo electrónico válido.\",\"emailRequired\":\"El correo electrónico es requerido.\",\"phoneRequired\":\"El número de teléfono es requerido.\",\"success\":\"Información de contacto validada correctamente.\",\"retry\":\"Reintentar\",\"sendCode\":\"Enviar código\",\"verifyCode\":\"Verificar\",\"codeLabel\":\"Código de verificación\",\"continue\":\"Continuar\",\"continueAriaLabel\":\"Continuar a la siguiente etapa\",\"skip\":\"Omitir\",\"completeFieldsAria\":\"Completa los campos requeridos para continuar\"},\"documentType\":{\"title\":\"Selecciona el tipo de documento\",\"subtitle\":\"Selecciona el tipo de documento que usarás para validar tu identidad.\",\"nationalId\":\"Identificación nacional\",\"nationalIdSublabel\":\"(CC, CE, TI, PPT)\",\"passport\":\"Pasaporte\",\"drivingLicense\":\"Licencia de conducir\",\"select\":\"Seleccionar\",\"documentNumberLabel\":\"Número de documento\",\"documentNumberPlaceholder\":\"Ingresa el número de documento\",\"nationalIdTypeLabel\":\"Tipo de identificación nacional\",\"nationalIdTypePlaceholder\":\"Selecciona el tipo de identificación\",\"error\":\"Selecciona un tipo de documento válido\",\"continue\":\"Continuar\",\"skip\":\"Omitir\"},\"countrySelection\":{\"title\":\"País del documento\",\"subtitle\":\"Selecciona el país donde fue emitido tu documento de identidad.\",\"stateTitle\":\"Estado emisor del documento\",\"placeholder\":\"Selecciona un país\",\"searchPlaceholder\":\"Buscar país...\",\"noResults\":\"Sin resultados\",\"continue\":\"Continuar\"},\"capture\":{\"title\":\"Captura tu documento\",\"intro\":{\"subtitle\":\"Usaremos la cámara de tu dispositivo\",\"cta\":\"Comenzar\",\"ctaAria\":\"Comenzar la captura del documento\",\"tips\":[\"Ten a la mano tu documento de identidad original, no fotocopias\",\"No cubras ninguna parte del documento con tus dedos\",\"Cuidado con los reflejos del holograma, pueden cubrir información importante de tu documento\"],\"tipsLabel\":\"Instrucciones para captura de documento\"},\"auto\":{\"title\":\"Captura tu Documento\",\"subtitle\":\"Mantén el documento estable\"},\"manualFront\":{\"title\":\"Captura Frontal\",\"subtitle\":\"Mantén el documento estable\"},\"manualBack\":{\"title\":\"Captura Dorsal\",\"subtitle\":\"Mantén el documento estable\"},\"retake\":\"Tomar otra foto\",\"retry\":\"Reintentar\",\"confirm\":\"Confirmar\",\"autoCaptureLoading\":\"Cargando captura automática del documento...\",\"manualFallback\":\"Captura manual\",\"fileInputFront\":\"Capturar parte frontal\",\"fileInputBack\":\"Capturar parte posterior\",\"selectImage\":\"Seleccionar imagen\",\"videoGuideFront\":\"Capturemos la parte frontal del documento\",\"videoGuideBack\":\"Capturemos la parte posterior del documento\",\"capturingFront\":\"Capturando la parte frontal del documento…\",\"capturingBack\":\"Capturando la parte posterior del documento…\",\"videoAriaFront\":\"Vista previa cámara para capturar parte frontal del documento\",\"videoAriaBack\":\"Vista previa cámara para capturar parte posterior del documento\",\"captureButton\":\"Capturar\",\"startingCamera\":\"Iniciando cámara...\",\"analyzing\":\"Analizando documento...\",\"hologramError\":\"La fotografía del documento presenta inconvenientes. Por favor, tómate otra foto.\",\"prevImage\":\"Imagen anterior\",\"nextImage\":\"Imagen siguiente\",\"autoCaptureAria\":\"Captura automática de documento\",\"preview\":{\"title\":\"Vista previa del documento\",\"subtitle\":\"Asegúrate de que el documento esté completo, sin reflejos y legible.\",\"imageAlt\":\"Vista previa del documento capturado\",\"tips\":[\"Capturaste la parte frontal del documento (aparece la foto)\",\"No se reflejan los hologramas sobre el documento\",\"La imagen es clara y todos los datos son legibles\",\"Capturaste el documento original, no una copia\"],\"retake\":\"Tomar otra foto\",\"submit\":\"Enviar foto\"},\"errors\":{\"init\":\"No se pudo iniciar la captura del documento.\",\"dismissed\":\"La captura fue cancelada.\",\"inactivity\":\"La sesión de captura expiró por inactividad.\",\"timeout\":\"La captura del documento tomó demasiado tiempo.\",\"resultFailed\":\"No se pudo recuperar el resultado de la captura.\",\"cancelled\":\"La sesión de escaneo fue cancelada.\",\"licenseMissing\":\"Falta la licencia para la captura automática.\",\"documentUnsupported\":\"El documento no es soportado por la captura automática.\"}},\"liveness\":{\"intro\":{\"title\":\"Tómate una selfie\",\"subtitle\":\"Usaremos la cámara frontal de tu dispositivo\",\"cta\":\"Comenzar\",\"description\":\"\"},\"capture\":{\"title\":\"Colócate frente a la cámara\",\"subtitle\":\"Mantén la posición\"},\"processing\":{\"title\":\"Iniciando biometría de seguridad...\",\"subtitle\":\"Analizando tu selfie\"},\"manual\":{\"title\":\"Captura de rostro\",\"subtitle\":\"Toma una foto completa de tu rostro\"},\"fileInputSelfie\":\"Capturar imagen selfie\",\"videoGuideSelfie\":\"Capturemos tu rostro\",\"capturingSelfie\":\"Capturando tu rostro…\",\"videoAriaSelfie\":\"Vista previa cámara frontal para selfie\",\"retry\":\"Reintentar\",\"success\":\"Verificación exitosa\",\"error\":\"No se pudo validar\",\"tipsLabel\":\"Instrucciones para la verificación facial\",\"tips\":[\"Ubícate en un lugar bien iluminado\",\"Asegúrate de que tu rostro esté completamente visible\",\"Evita usar lentes oscuros, mascarillas o sombreros\",\"Mira directamente a la cámara durante todo el proceso\"],\"check\":{\"tipsTitle\":\"Consejos para una captura exitosa:\",\"errorSubtitle\":\"\",\"title\":\"Verificando tu selfie\",\"subtitle\":\"Estamos validando que tu rostro sea visible y esté correctamente capturado.\",\"continue\":\"Continuar\",\"tips\":[\"Tu rostro aparece completo en la foto\",\"Solo hay un rostro en la foto\",\"La imagen es nítida y tus rasgos son legibles\",\"No llevas gafas de sol, gorra ni mascarilla\"]},\"recapture\":\"Tomar otra selfie\",\"continue\":\"Continuar\",\"accessoryError\":{\"title\":\"No pudimos verificar tu rostro\",\"subtitle\":\"Para continuar con tu prueba de vida, asegúrate de que tu rostro esté completamente visible y libre de obstáculos.\",\"detected\":\"Detectamos que estás usando uno o más de estos:\",\"sunglasses\":\"Gafas de sol\",\"mask\":\"Mascarilla o tapabocas\",\"cap\":\"Sombrero o gorra\"},\"preview\":{\"title\":\"Revisa tu selfie\"},\"noSelfie\":\"No hay selfie capturada.\",\"confirm\":\"Continuar\",\"livenessUnavailable\":\"La verificación facial no está disponible para esta integración.\",\"manualFallback\":\"La verificación automática se interrumpió. Puedes reintentar con tu cámara.\",\"preparingRetry\":\"Preparando nuevo intento...\",\"imageProcessError\":\"Error al procesar la imagen\",\"livenessLoadingOverlay\":\"Cargando interfaz de verificación...\",\"livenessAria\":\"Verificación de vida\",\"livenessRetryAria\":\"Reintentar verificación de vida\",\"livenessForceLoadAria\":\"Forzar carga de la interfaz de verificación\",\"iframeTitle\":\"Interfaz de verificación de identidad biométrica\",\"selfieImageAlt\":\"Selfie\",\"livenessActive\":\"Activa\",\"livenessLoadError\":\"Si no carga, haz clic aquí\",\"completeFieldsAria\":\"Completa los campos requeridos para continuar\",\"errors\":{\"init\":\"No se pudo iniciar la verificación biométrica.\",\"missingParams\":\"Faltan parámetros requeridos para iniciar la sesión.\",\"server\":\"Algo salió mal, por favor reintentalo.\",\"invalidSession\":\"La respuesta del servidor no contiene un SessionId válido.\",\"sessionServer\":\"Error del servidor al iniciar la sesión de liveness: {status} {statusText}\",\"timeout\":\"Se agotó el tiempo de espera de la conexión. Por favor, inténtalo de nuevo.\",\"landscape\":\"La orientación horizontal no es compatible. Rote su dispositivo a posición vertical.\",\"failed\":\"No pudimos validar tu identidad. Por favor, intenta de nuevo.\",\"missingSession\":\"SessionId no disponible para consultar el resultado.\",\"missingParamsResult\":\"Faltan parámetros requeridos para consultar el resultado.\",\"resultServer\":\"Error del servidor al consultar el resultado: {status} {statusText}\",\"retryStatus\":\"Error consultando el estado de liveness.\",\"processError\":\"Error al procesar la imagen.\",\"noBlob\":\"No se detectó rostro en la imagen.\",\"noFaceDetect\":\"No pudimos detectar tu rostro. Asegúrate de que esté completamente visible.\",\"multipleFaces\":\"Se detectaron varios rostros. Intenta de nuevo con una sola persona en el encuadre.\",\"docDetected\":\"Parece haber un documento en la imagen. Asegúrate de que solo tu rostro se vea.\",\"screenDetected\":\"Parece haber una pantalla o reflejo. Asegúrate de tomar la foto directamente.\",\"accessories\":\"Se detectaron accesorios (gafas, gorra, mascarilla). Retíralos y vuelve a intentarlo.\",\"unrecognized\":\"No pudimos reconocer tu rostro. Por favor, inténtalo de nuevo.\"}},\"result\":{\"title\":\"Estado de la solicitud\",\"loadingText\":\"Enviando información a nuestros servidores...\",\"successTitle\":\"Confirmación de datos\",\"errorTitle\":\"Error en el envío\",\"successMessage\":\"Tu información ha sido recibida correctamente.\",\"onboarding\":{\"finish\":\"Siguiente\"},\"reverification\":{\"successTitle\":\"Validación exitosa\",\"finish\":\"Finalizar\"},\"error\":\"Ocurrió un problema al procesar tu información. Puedes intentarlo de nuevo.\",\"outcomes\":{\"contractNotFound\":\"No encontramos la configuración de esta verificación.\",\"contractInactive\":\"Esta verificación no está disponible.\",\"duplicateRecord\":\"Ya existe un registro con esta identificación.\",\"filesNotAllowed\":\"El tipo de archivo no está permitido para esta verificación.\",\"livenessInvalid\":\"No pudimos validar la prueba de vida.\",\"livenessNotPassed\":\"La prueba de vida no fue superada.\",\"mediaRequired\":\"Falta la imagen o el video de la verificación.\",\"filesFailed\":\"No pudimos enviar los archivos. Intenta de nuevo.\",\"attemptsExceeded\":\"Se agotaron los intentos permitidos.\",\"quota\":\"No hay cupo disponible para continuar esta verificación.\",\"verificationLimit\":\"Se alcanzó el límite de verificaciones permitidas.\"},\"application\":{\"identicalImages\":\"Las imágenes enviadas son iguales.\",\"similarImages\":\"Las imágenes enviadas son demasiado parecidas.\",\"badText\":\"No pudimos leer el texto del documento.\",\"blurryText\":\"El texto del documento se ve borroso.\",\"smallImageSize\":\"La imagen es demasiado pequeña.\",\"noFace\":\"No encontramos un rostro en la imagen.\",\"noDocument\":\"No encontramos un documento en la imagen.\",\"missingFields\":\"Faltan datos del documento.\",\"internalError\":\"No pudimos completar la verificación.\",\"multipleFaces\":\"Hay más de un rostro en la imagen.\",\"unexpectedData\":\"La información enviada no coincide con lo esperado.\",\"noText\":\"No encontramos texto en el documento.\",\"grayscaleImage\":\"La imagen debe ser a color.\",\"screenPhoto\":\"La foto parece tomada de una pantalla.\",\"wrongFormat\":\"El formato del archivo no es válido.\",\"noMrz\":\"No encontramos la zona de lectura del documento.\",\"badMrz\":\"No pudimos leer la zona de lectura del documento.\",\"noPdf417\":\"No encontramos el código del documento.\",\"badPdf417\":\"No pudimos leer el código del documento.\",\"typeMismatch\":\"El tipo de documento no coincide.\",\"countryMismatch\":\"El país del documento no coincide.\",\"conversionFailed\":\"No pudimos procesar el archivo.\"},\"serverError\":\"Algo salió mal\",\"serverErrorSubtitle\":\"Tuvimos un problema procesando tu solicitud.\",\"dataError\":\"No pudimos enviar tu información\",\"retry\":\"Reintentar\",\"resend\":\"Reenviar\",\"errorHint\":\"Si el problema continúa después de reintentar, puedes salir del proceso y revisaremos la causa.\",\"autoCloseNote\":\"Cerrando en {seconds} segundo(s)...\"},\"errors\":{\"generic\":\"Algo salió mal. Intenta de nuevo.\",\"title\":\"No pudimos continuar\",\"startup\":{\"userExists\":\"Ya tienes una identidad verificada. No necesitas registrarte de nuevo.\",\"userNotFound\":\"No encontramos una identidad registrada para verificar de nuevo.\",\"flowUnavailable\":\"No pudimos iniciar la verificación. Este proceso no está disponible en este momento.\",\"startFailed\":\"No pudimos iniciar la verificación.\",\"notFound\":\"No pudimos iniciar la verificación. La configuración no se encuentra.\",\"missingInformation\":\"No pudimos iniciar la verificación. La configuración está incompleta.\",\"unauthorized\":\"No pudimos autorizar la solicitud.\",\"unreachable\":\"No pudimos conectar con el servicio.\",\"unreachableRetry\":\"No pudimos conectar con el servicio.\",\"unavailable\":\"El servicio no está disponible en este momento.\"},\"configFetchFailed\":\"No se pudo cargar la configuración del SDK\",\"unknown\":\"Error desconocido\",\"cameraRequired\":\"Se requiere cámara para continuar. Verifica los permisos del navegador.\",\"hologramValidation\":\"Error al validar el documento. Por favor, reintenta.\",\"invalidFileType\":\"El archivo seleccionado no es válido. Solo se aceptan imágenes en formato PNG, JPG o JPEG.\",\"cameraDenied\":\"Permisos de cámara denegados. Por favor, habilite el acceso en la configuración del navegador.\",\"cameraRetry\":\"No se pudo acceder a la cámara después de varios intentos.\",\"cameraInsecure\":\"El acceso a la cámara requiere una conexión segura (HTTPS o localhost).\",\"cameraUnsupported\":\"Tu navegador no soporta acceso a la cámara. Usa Safari, Chrome o Firefox actualizado.\",\"cameraAccess\":\"No se pudo acceder a la cámara. Verifica permisos.\",\"cameraUnavailable\":\"La cámara seleccionada ya no está disponible. Buscando otra...\",\"videoPlayback\":\"No se pudo iniciar el video automáticamente. Toca para continuar.\",\"payloadMissing\":\"Faltan datos requeridos: {fields}. Por favor intenta nuevamente.\",\"resultServer\":\"Error al enviar la información: {status} {statusText}\",\"selectCamera\":\"Seleccionar cámara\",\"cameraPermissionRequired\":\"Se requiere permiso de cámara\",\"selfieNoFaceDetect\":\"No detectamos tu rostro. Ponte frente a la cámara e inténtalo de nuevo.\",\"selfieDocDetected\":\"Detectamos un documento en lugar de un rostro. Quita el documento de la foto.\",\"selfieScreenDetected\":\"Detectamos una pantalla en lugar de un rostro. Inténtalo de nuevo con tu rostro real.\",\"selfieAccessories\":\"No pudimos verificar tu rostro porque llevas un accesorio.\",\"selfieUnrecognized\":\"No pudimos reconocer tu rostro. Por favor, reintenta.\"},\"confirmation\":{\"atdpDecline\":{\"title\":\"Confirmación\",\"message\":\"Si no aceptas la Política de Tratamiento de Datos, no podemos continuar con el proceso de verificación. Si continúas, el proceso finalizará.\",\"cancel\":\"Continuar proceso\",\"confirm\":\"No aceptar y salir\"},\"close\":{\"title\":\"Confirmación\",\"message\":\"Si cierras ahora, el proceso de verificación quedará incompleto. Podrás retomarlo más tarde.\",\"cancel\":\"Continuar proceso\",\"confirm\":\"Salir\"}},\"common\":{\"loading\":\"Cargando...\",\"placeholder\":\"…\",\"continue\":\"Continuar\",\"cancel\":\"Cancelar\",\"skip\":\"Omitir\",\"back\":\"Atrás\",\"action\":\"Acción\",\"close\":\"Cerrar\",\"selectOption\":\"Selecciona una opción\",\"selectImage\":\"Seleccionar imagen\",\"stepOf\":\"Paso {current} de {total}\",\"poweredBy\":\"Powered by Become Digital\"},\"faceliveness\":{\"photosensitivityHeading\":\"Advertencia de fotosensibilidad\",\"photosensitivityBody\":\"Este check flashea diferentes colores. Use precaución si es fotosensible.\",\"photosensitivityInfo\":\"Algunas personas pueden experimentar ataques epilépticos cuando se exponen a luces de colores. Tenga cuidado si usted, o alguien de su familia, tiene una afección epiléptica.\",\"photosensitivityLabel\":\"Más información sobre fotosensibilidad\",\"goodFitCaption\":\"Buen ajuste\",\"goodFitAlt\":\"La ilustración del rostro de una persona, ajustada al interior del ovalo perfectamente.\",\"tooFarCaption\":\"Demasiado lejos\",\"startBeginCheck\":\"Comenzar verificación\",\"hintCenterFace\":\"Centre su rostro y de click al botón 'Comenzar verificación'\",\"hintMoveFaceFront\":\"Mueva el rostro al frente de la cámara\",\"hintTooManyFaces\":\"Asegúrese que solo un rostro esté al frente de la cámara\",\"hintFaceDetected\":\"Rostro detectado\",\"hintTooClose\":\"Aléjese\",\"hintTooFar\":\"Acérquese\",\"hintConnecting\":\"Conectando...\",\"hintVerifying\":\"Verificando...\",\"hintHoldFace\":\"¡Permanezca quieto!\",\"retryCamera\":\"Reintentar\",\"waitingCamera\":\"Esperando que acepte los permisos de la cámara\",\"cameraMinSpecsTitle\":\"La cámara no cumple los requisitos mínimos\",\"cameraMinSpecsMessage\":\"La cámara debe tener una resolución mínima de 320*240 y 15 frames por segundo.\",\"cameraNotFoundTitle\":\"No pudimos acceder a tu cámara.\",\"cameraNotFoundMessage\":\"Asegúrese de dar los permisos para el uso de la cámara en el navegador, que la cámara no se esté usando por otra aplicación y reintente. Si está en un computador verifique que la cámara esté conectada\",\"errorLabel\":\"Atención\",\"timeoutTitle\":\"Tiempo agotado\",\"timeoutMessage\":\"Rostro no encontrado dentro del óvalo en el límite de tiempo. Inténtalo de nuevo y llena completamente el óvalo con la cara.\",\"faceDistanceTitle\":\"Acercamiento detectado\",\"faceDistanceMessage\":\"Evita estar muy cerca mientras se establece la conexión.\",\"multipleFacesTitle\":\"Se detectaron varios rostros\",\"multipleFacesMessage\":\"Asegúrese que solo haya un solo rostro al frente de la cámara al conectarse.\",\"clientErrorTitle\":\"Problema de conexión\",\"clientErrorMessage\":\"No pudimos validar la información. Por favor revisa tu conexión a internet.\",\"serverErrorTitle\":\"Problema técnico\",\"serverErrorMessage\":\"Ocurrió un inconveniente procesando tu solicitud. Por favor inténtalo nuevamente más tarde.\",\"landscapeTitle\":\"Orientación horizontal (Landscape) no soportado\",\"landscapeMessage\":\"Rote su dispositivo en orientación vertical (Portrait)\",\"portraitMessage\":\"Asegúrese que su dispositivo permanezca en posición vertical (Portrait) mientras se verifica.\",\"tryAgain\":\"Reintentar\"},\"branding\":{\"logo\":{\"alt\":\"Logo de marca\"}}}\""
+      "length": 20425,
+      "value": "\"{\"intro\":{\"title\":\"Verifica tu identidad\",\"header\":{\"reminder\":\"\",\"description\":\"Antes de comenzar\"},\"welcome\":\"¡Bienvenido al portal de validación de identidad!\",\"body\":\"A continuación te guiaremos paso a paso para completar tu verificación. Durante el proceso, te pediremos la información necesaria para confirmar tu identidad. Sigue las instrucciones en pantalla y asegúrate de estar en un lugar bien iluminado.\",\"cta\":\"Continuar\",\"ctaAriaLabel\":\"Continuar con el proceso de verificación\",\"tipsLabel\":\"Instrucciones\",\"tips\":[],\"journey\":{\"lead\":\"Ten a la mano tu documento y busca un lugar con buena luz. Solo tomará un par de minutos.\",\"document\":{\"title\":\"Documento de identidad\",\"description\":\"Toma una foto clara de tu documento vigente\"},\"selfie\":{\"title\":\"Selfie en vivo\",\"description\":\"Un breve escaneo facial para confirmar que eres tú\"},\"confirmation\":{\"title\":\"\"}},\"prepare\":{\"title\":\"\",\"items\":{\"document\":{\"title\":\"\"},\"lighting\":{\"title\":\"\"},\"camera\":{\"title\":\"\"}}},\"privacyNotice\":\"Consulta el [aviso de privacidad](#privacyNotice) sobre el tratamiento de tus datos.\"},\"atdp\":{\"title\":\"Política de Tratamiento de Datos\",\"subtitle\":\"Antes de continuar, necesitamos que aceptes los términos y condiciones.\",\"markdown\":\"Somos un encargado del tratamiento que presta servicios de verificación a terceros (responsables del tratamiento). La entidad con la que tienes tu relación es quien define las finalidades y los medios del tratamiento, y es la titular de la política de privacidad aplicable. Nosotros tratamos tus datos exclusivamente para prestar el servicio contratado y siguiendo instrucciones del responsable. Si deseas conocer en detalle la política de privacidad del responsable, consúltala con tu entidad.\\n\\nEste texto es informativo y no requiere aceptación expresa para continuar, salvo que tu contrato indique lo contrario.\",\"accept\":\"Acepto y continúo\",\"decline\":\"No acepto\",\"contentLabel\":\"Contenido del aviso de tratamiento de datos\",\"checkboxLabel\":\"Declaro que he leído y acepto la Política de Tratamiento de Datos para continuar.\",\"shortPolicy\":\"Para continuar es necesario que autorices el tratamiento de tus datos personales y biométricos, de acuerdo con nuestro [aviso de privacidad](#atdp).\"},\"contactValidation\":{\"title\":\"Información de contacto\",\"subtitle\":\"Necesitamos esta información como parte de tu proceso de verificación.\",\"phoneLabel\":\"Número de teléfono\",\"emailLabel\":\"Correo electrónico\",\"phonePlaceholder\":\"Ej: +34 600 123 456\",\"emailPlaceholder\":\"ejemplo@correo.com\",\"phoneHint\":\"Ingresa tu número de teléfono (mínimo 8 dígitos). El código de país es opcional.\",\"emailHint\":\"Ingresa tu correo electrónico.\",\"phoneError\":\"Ingresa un número de teléfono válido (mínimo 8 dígitos, solo números).\",\"emailError\":\"Ingresa un correo electrónico válido.\",\"emailRequired\":\"El correo electrónico es requerido.\",\"phoneRequired\":\"El número de teléfono es requerido.\",\"success\":\"Información de contacto validada correctamente.\",\"retry\":\"Reintentar\",\"sendCode\":\"Enviar código\",\"verifyCode\":\"Verificar\",\"codeLabel\":\"Código de verificación\",\"continue\":\"Continuar\",\"continueAriaLabel\":\"Continuar a la siguiente etapa\",\"skip\":\"Omitir\",\"completeFieldsAria\":\"Completa los campos requeridos para continuar\"},\"documentType\":{\"title\":\"Elige tu documento\",\"subtitle\":\"Toca el que usarás para validar tu identidad.\",\"nationalId\":\"Identificación nacional\",\"nationalIdSublabel\":\"CC, CE, TI, PPT\",\"passport\":\"Pasaporte\",\"drivingLicense\":\"Licencia de conducir\",\"select\":\"Seleccionar\",\"documentNumberLabel\":\"Número de documento\",\"documentNumberPlaceholder\":\"Ingresa el número de documento\",\"nationalIdTypeLabel\":\"Tipo de identificación nacional\",\"nationalIdTypePlaceholder\":\"Selecciona el tipo de identificación\",\"error\":\"Selecciona un tipo de documento válido\",\"continue\":\"Continuar\",\"skip\":\"Omitir\",\"passportSublabel\":\"Documento de viaje\",\"drivingLicenseSublabel\":\"Licencia vigente\"},\"countrySelection\":{\"title\":\"País del documento\",\"subtitle\":\"Selecciona el país donde fue emitido tu documento de identidad.\",\"stateTitle\":\"Estado emisor del documento\",\"placeholder\":\"Selecciona un país\",\"searchPlaceholder\":\"Buscar país...\",\"noResults\":\"Sin resultados\",\"continue\":\"Continuar\"},\"capture\":{\"title\":\"Prepara tu documento\",\"intro\":{\"subtitle\":\"Sigue estas pautas para que tu documento se lea a la primera.\",\"cta\":\"Tomar foto\",\"ctaAria\":\"Comenzar captura de documento\",\"tips\":[\"Ten a la mano tu documento de identidad original, no fotocopias\",\"No cubras ninguna parte del documento con tus dedos\",\"Cuidado con los reflejos del holograma, pueden cubrir información importante de tu documento\"],\"tipsLabel\":\"Instrucciones para captura de documento\"},\"auto\":{\"title\":\"Captura tu documento\",\"subtitle\":\"Mantén el documento estable\"},\"manualFront\":{\"title\":\"Captura frontal\",\"subtitle\":\"Mantén el documento estable\"},\"manualBack\":{\"title\":\"Captura dorsal\",\"subtitle\":\"Mantén el documento estable\"},\"retake\":\"Tomar otra foto\",\"retry\":\"Reintentar\",\"confirm\":\"Confirmar\",\"autoCaptureLoading\":\"Preparando la cámara\",\"manualFallback\":\"Captura manual\",\"fileInputFront\":\"Capturar parte frontal\",\"fileInputBack\":\"Capturar parte posterior\",\"selectImage\":\"Seleccionar imagen\",\"videoGuideFront\":\"Capturemos la parte frontal del documento\",\"videoGuideBack\":\"Capturemos la parte posterior del documento\",\"capturingFront\":\"Capturando la parte frontal del documento…\",\"capturingBack\":\"Capturando la parte posterior del documento…\",\"videoAriaFront\":\"Vista previa cámara para capturar parte frontal del documento\",\"videoAriaBack\":\"Vista previa cámara para capturar parte posterior del documento\",\"captureButton\":\"Capturar\",\"startingCamera\":\"Iniciando cámara...\",\"analyzing\":\"Revisando tu documento\",\"hologramError\":\"Hay reflejos o partes del documento que no se ven bien.\",\"prevImage\":\"Imagen anterior\",\"nextImage\":\"Imagen siguiente\",\"autoCaptureAria\":\"Captura automática de documento\",\"preview\":{\"title\":\"Vista previa del documento\",\"subtitle\":\"Asegúrate de que el documento esté completo, sin reflejos y legible.\",\"imageAlt\":\"Vista previa del documento capturado\",\"tips\":[\"Capturaste la parte frontal del documento (aparece la foto)\",\"No se reflejan los hologramas sobre el documento\",\"La imagen es clara y todos los datos son legibles\",\"Capturaste el documento original, no una copia\"],\"retake\":\"Tomar otra foto\",\"submit\":\"Enviar foto\"},\"errors\":{\"init\":\"No se pudo iniciar la captura del documento.\",\"dismissed\":\"La captura fue cancelada.\",\"inactivity\":\"La sesión de captura expiró por inactividad.\",\"timeout\":\"La captura del documento tomó demasiado tiempo.\",\"resultFailed\":\"No se pudo recuperar el resultado de la captura.\",\"cancelled\":\"La sesión de escaneo fue cancelada.\",\"licenseMissing\":\"Falta la licencia para la captura automática.\",\"documentUnsupported\":\"El documento no es soportado por la captura automática.\"},\"review\":{\"title\":\"Revisa tu documento\",\"subtitle\":\"¿Los datos son legibles y sin reflejos sobre el texto?\",\"imageAlt\":\"Vista previa del documento capturado\",\"retake\":\"Otra foto\",\"submit\":\"Continuar\"}},\"liveness\":{\"intro\":{\"title\":\"Prepárate para la cámara\",\"subtitle\":\"En un momento, te pediremos que te tomes una selfie para confirmar que realmente eres tú\",\"cta\":\"Iniciar verificación\",\"description\":\"\"},\"capture\":{\"title\":\"Colócate frente a la cámara\",\"subtitle\":\"Mantén la posición\"},\"processing\":{\"title\":\"Preparando la cámara\",\"subtitle\":\"Un momento, estamos preparando la verificación de tu rostro.\"},\"manual\":{\"title\":\"Captura de rostro\",\"subtitle\":\"Toma una foto completa de tu rostro\"},\"fileInputSelfie\":\"Capturar imagen selfie\",\"videoGuideSelfie\":\"Capturemos tu rostro\",\"capturingSelfie\":\"Capturando tu rostro…\",\"videoAriaSelfie\":\"Vista previa cámara frontal para selfie\",\"retry\":\"Reintentar\",\"success\":\"Verificación exitosa\",\"error\":\"No se pudo validar\",\"tipsLabel\":\"Instrucciones para la verificación facial\",\"tips\":[\"Ubícate en un lugar bien iluminado\",\"Asegúrate de que tu rostro esté completamente visible\",\"Evita usar lentes oscuros, mascarillas o sombreros\",\"Mira directamente a la cámara durante todo el proceso\"],\"check\":{\"tipsTitle\":\"Consejos para una captura exitosa:\",\"errorSubtitle\":\"\",\"title\":\"Verificando tu selfie\",\"subtitle\":\"Estamos validando que tu rostro sea visible y esté correctamente capturado.\",\"continue\":\"Continuar\",\"tips\":[\"Tu rostro aparece completo en la foto\",\"Solo hay un rostro en la foto\",\"La imagen es nítida y tus rasgos son legibles\",\"No llevas gafas de sol, gorra ni mascarilla\"]},\"recapture\":\"Otra selfie\",\"continue\":\"Continuar\",\"accessoryError\":{\"title\":\"Tu rostro no se ve completo\",\"subtitle\":\"Quítate lo que lo cubra y vuelve a intentarlo\",\"detected\":\"Detectamos alguno de estos:\",\"sunglasses\":\"Lentes oscuros\",\"mask\":\"Mascarilla\",\"cap\":\"Gorra o sombrero\"},\"preview\":{\"title\":\"Revisa tu selfie\"},\"noSelfie\":\"No hay selfie capturada.\",\"confirm\":\"Enviar selfie\",\"livenessUnavailable\":\"La verificación facial no está disponible para esta integración.\",\"manualFallback\":\"La verificación automática se interrumpió. Puedes reintentar con tu cámara.\",\"preparingRetry\":\"Preparando nuevo intento...\",\"imageProcessError\":\"Error al procesar la imagen\",\"livenessLoadingOverlay\":\"Cargando interfaz de verificación...\",\"livenessAria\":\"Verificación de vida\",\"livenessRetryAria\":\"Reintentar verificación de vida\",\"livenessForceLoadAria\":\"Forzar carga de la interfaz de verificación\",\"iframeTitle\":\"Interfaz de verificación de identidad biométrica\",\"selfieImageAlt\":\"Selfie\",\"livenessActive\":\"Activa\",\"livenessLoadError\":\"Si no carga, haz clic aquí\",\"completeFieldsAria\":\"Completa los campos requeridos para continuar\",\"errors\":{\"init\":\"No se pudo iniciar la verificación biométrica.\",\"missingParams\":\"Faltan parámetros requeridos para iniciar la sesión.\",\"server\":\"Algo salió mal, por favor reintentalo.\",\"invalidSession\":\"La respuesta del servidor no contiene un SessionId válido.\",\"sessionServer\":\"Error del servidor al iniciar la sesión de liveness: {status} {statusText}\",\"timeout\":\"Se agotó el tiempo de espera de la conexión. Por favor, inténtalo de nuevo.\",\"landscape\":\"La orientación horizontal no es compatible. Rote su dispositivo a posición vertical.\",\"failed\":\"No pudimos validar tu identidad. Por favor, intenta de nuevo.\",\"missingSession\":\"SessionId no disponible para consultar el resultado.\",\"missingParamsResult\":\"Faltan parámetros requeridos para consultar el resultado.\",\"resultServer\":\"Error del servidor al consultar el resultado: {status} {statusText}\",\"retryStatus\":\"Error consultando el estado de liveness.\",\"processError\":\"Error al procesar la imagen.\",\"noBlob\":\"No se detectó rostro en la imagen.\",\"noFaceDetect\":\"No pudimos detectar tu rostro. Asegúrate de que esté completamente visible.\",\"multipleFaces\":\"Se detectaron varios rostros. Intenta de nuevo con una sola persona en el encuadre.\",\"docDetected\":\"Parece haber un documento en la imagen. Asegúrate de que solo tu rostro se vea.\",\"screenDetected\":\"Parece haber una pantalla o reflejo. Asegúrate de tomar la foto directamente.\",\"accessories\":\"Se detectaron accesorios (gafas, gorra, mascarilla). Retíralos y vuelve a intentarlo.\",\"unrecognized\":\"No pudimos reconocer tu rostro. Por favor, inténtalo de nuevo.\"},\"review\":{\"title\":\"Revisa tu selfie\",\"subtitle\":\"Si algo no se ve bien, tómala de nuevo\",\"validating\":\"Revisando tu selfie…\",\"continue\":\"Continuar\"}},\"result\":{\"title\":\"Enviando tu verificación\",\"loadingText\":\"Estamos enviando tu información de forma segura.\",\"successTitle\":\"Hemos recibido tu información\",\"errorTitle\":\"No pudimos completar la verificación\",\"successMessage\":\"Completaste todos los pasos. Tu verificación está en revisión.\",\"onboarding\":{\"finish\":\"Finalizar\"},\"reverification\":{\"successTitle\":\"Hemos recibido tu información\",\"finish\":\"Finalizar\"},\"error\":\"Ocurrió un problema al procesar tu información. Puedes intentarlo de nuevo.\",\"outcomes\":{\"contractNotFound\":\"No encontramos la configuración de esta verificación.\",\"contractInactive\":\"Esta verificación no está disponible.\",\"duplicateRecord\":\"Ya existe un registro con esta identificación.\",\"filesNotAllowed\":\"El tipo de archivo no está permitido para esta verificación.\",\"livenessInvalid\":\"No pudimos validar la prueba de vida.\",\"livenessNotPassed\":\"La prueba de vida no fue superada.\",\"mediaRequired\":\"Falta la imagen o el video de la verificación.\",\"filesFailed\":\"No pudimos enviar los archivos. Intenta de nuevo.\",\"attemptsExceeded\":\"Se agotaron los intentos permitidos.\",\"quota\":\"No hay cupo disponible para continuar esta verificación.\",\"verificationLimit\":\"Se alcanzó el límite de verificaciones permitidas.\"},\"application\":{\"identicalImages\":\"Las imágenes enviadas son iguales.\",\"similarImages\":\"Las imágenes enviadas son demasiado parecidas.\",\"badText\":\"No pudimos leer el texto del documento.\",\"blurryText\":\"El texto del documento se ve borroso.\",\"smallImageSize\":\"La imagen es demasiado pequeña.\",\"noFace\":\"No encontramos un rostro en la imagen.\",\"noDocument\":\"No encontramos un documento en la imagen.\",\"missingFields\":\"Faltan datos del documento.\",\"internalError\":\"No pudimos completar la verificación.\",\"multipleFaces\":\"Hay más de un rostro en la imagen.\",\"unexpectedData\":\"La información enviada no coincide con lo esperado.\",\"noText\":\"No encontramos texto en el documento.\",\"grayscaleImage\":\"La imagen debe ser a color.\",\"screenPhoto\":\"La foto parece tomada de una pantalla.\",\"wrongFormat\":\"El formato del archivo no es válido.\",\"noMrz\":\"No encontramos la zona de lectura del documento.\",\"badMrz\":\"No pudimos leer la zona de lectura del documento.\",\"noPdf417\":\"No encontramos el código del documento.\",\"badPdf417\":\"No pudimos leer el código del documento.\",\"typeMismatch\":\"El tipo de documento no coincide.\",\"countryMismatch\":\"El país del documento no coincide.\",\"conversionFailed\":\"No pudimos procesar el archivo.\"},\"serverError\":\"Algo salió mal\",\"serverErrorSubtitle\":\"Tuvimos un problema procesando tu solicitud.\",\"dataError\":\"No pudimos enviar tu información\",\"retry\":\"Reintentar\",\"resend\":\"Reenviar\",\"errorHint\":\"Si el problema continúa después de reintentar, puedes salir del proceso y revisaremos la causa.\",\"autoCloseNote\":\"Cerrando en {seconds} segundo(s)...\"},\"errors\":{\"generic\":\"Algo salió mal. Intenta de nuevo.\",\"title\":\"No pudimos continuar\",\"startup\":{\"userExists\":\"Ya tienes una identidad verificada. No necesitas registrarte de nuevo.\",\"userNotFound\":\"No encontramos una identidad registrada para verificar de nuevo.\",\"flowUnavailable\":\"No pudimos iniciar la verificación. Este proceso no está disponible en este momento.\",\"startFailed\":\"No pudimos iniciar la verificación.\",\"notFound\":\"No pudimos iniciar la verificación. La configuración no se encuentra.\",\"missingInformation\":\"No pudimos iniciar la verificación. La configuración está incompleta.\",\"unauthorized\":\"No pudimos autorizar la solicitud.\",\"unreachable\":\"No pudimos conectar con el servicio.\",\"unreachableRetry\":\"No pudimos conectar con el servicio.\",\"unavailable\":\"El servicio no está disponible en este momento.\"},\"configFetchFailed\":\"No se pudo cargar la configuración del SDK\",\"unknown\":\"Error desconocido\",\"cameraRequired\":\"Se requiere cámara para continuar. Verifica los permisos del navegador.\",\"hologramValidation\":\"No pudimos revisar tu documento en este momento. Verifica tu conexión y vuelve a intentarlo.\",\"invalidFileType\":\"El archivo seleccionado no es válido. Solo se aceptan imágenes en formato PNG, JPG o JPEG.\",\"cameraDenied\":\"Permisos de cámara denegados. Por favor, habilite el acceso en la configuración del navegador.\",\"cameraRetry\":\"No se pudo acceder a la cámara después de varios intentos.\",\"cameraInsecure\":\"El acceso a la cámara requiere una conexión segura (HTTPS o localhost).\",\"cameraUnsupported\":\"Tu navegador no soporta acceso a la cámara. Usa Safari, Chrome o Firefox actualizado.\",\"cameraAccess\":\"No se pudo acceder a la cámara. Verifica permisos.\",\"cameraUnavailable\":\"La cámara seleccionada ya no está disponible. Buscando otra...\",\"videoPlayback\":\"No se pudo iniciar el video automáticamente. Toca para continuar.\",\"payloadMissing\":\"Faltan datos requeridos: {fields}. Por favor intenta nuevamente.\",\"resultServer\":\"Error al enviar la información: {status} {statusText}\",\"selectCamera\":\"Seleccionar cámara\",\"cameraPermissionRequired\":\"Se requiere permiso de cámara\",\"selfieNoFaceDetect\":\"No detectamos tu rostro. Ponte frente a la cámara e inténtalo de nuevo.\",\"selfieDocDetected\":\"Detectamos un documento en lugar de un rostro. Quita el documento de la foto.\",\"selfieScreenDetected\":\"Detectamos una pantalla en lugar de un rostro. Inténtalo de nuevo con tu rostro real.\",\"selfieAccessories\":\"No pudimos verificar tu rostro porque llevas un accesorio.\",\"selfieUnrecognized\":\"No pudimos reconocer tu rostro. Por favor, reintenta.\"},\"confirmation\":{\"atdpDecline\":{\"title\":\"Confirmación\",\"message\":\"Si no aceptas la Política de Tratamiento de Datos, no podemos continuar con el proceso de verificación. Si continúas, el proceso finalizará.\",\"cancel\":\"Continuar\",\"confirm\":\"No aceptar\"},\"close\":{\"title\":\"Confirmación\",\"message\":\"Si cierras ahora, el proceso de verificación quedará incompleto. Podrás retomarlo más tarde.\",\"cancel\":\"Continuar\",\"confirm\":\"Salir\"}},\"common\":{\"loading\":\"Cargando...\",\"placeholder\":\"…\",\"continue\":\"Continuar\",\"cancel\":\"Cancelar\",\"skip\":\"Omitir\",\"back\":\"Atrás\",\"action\":\"Acción\",\"close\":\"Cerrar\",\"selectOption\":\"Selecciona una opción\",\"selectImage\":\"Seleccionar imagen\",\"stepOf\":\"Paso {current} de {total}\",\"poweredBy\":\"Powered by Become Digital\"},\"faceliveness\":{\"photosensitivityHeading\":\"Advertencia de fotosensibilidad\",\"photosensitivityBody\":\"Este check flashea diferentes colores. Use precaución si es fotosensible.\",\"photosensitivityInfo\":\"Algunas personas pueden experimentar ataques epilépticos cuando se exponen a luces de colores. Tenga cuidado si usted, o alguien de su familia, tiene una afección epiléptica.\",\"photosensitivityLabel\":\"Más información sobre fotosensibilidad\",\"goodFitCaption\":\"Buen ajuste\",\"goodFitAlt\":\"La ilustración del rostro de una persona, ajustada al interior del ovalo perfectamente.\",\"tooFarCaption\":\"Demasiado lejos\",\"startBeginCheck\":\"Comenzar verificación\",\"hintCenterFace\":\"Centre su rostro y de click al botón 'Comenzar verificación'\",\"hintMoveFaceFront\":\"Mueva el rostro al frente de la cámara\",\"hintTooManyFaces\":\"Asegúrese que solo un rostro esté al frente de la cámara\",\"hintFaceDetected\":\"Rostro detectado\",\"hintTooClose\":\"Aléjese\",\"hintTooFar\":\"Acérquese\",\"hintConnecting\":\"Conectando...\",\"hintVerifying\":\"Verificando...\",\"hintHoldFace\":\"¡Permanezca quieto!\",\"retryCamera\":\"Reintentar\",\"waitingCamera\":\"Esperando que acepte los permisos de la cámara\",\"cameraMinSpecsTitle\":\"La cámara no cumple los requisitos mínimos\",\"cameraMinSpecsMessage\":\"La cámara debe tener una resolución mínima de 320*240 y 15 frames por segundo.\",\"cameraNotFoundTitle\":\"No pudimos acceder a tu cámara.\",\"cameraNotFoundMessage\":\"Asegúrese de dar los permisos para el uso de la cámara en el navegador, que la cámara no se esté usando por otra aplicación y reintente. Si está en un computador verifique que la cámara esté conectada\",\"errorLabel\":\"Atención\",\"timeoutTitle\":\"Tiempo agotado\",\"timeoutMessage\":\"Rostro no encontrado dentro del óvalo en el límite de tiempo. Inténtalo de nuevo y llena completamente el óvalo con la cara.\",\"faceDistanceTitle\":\"Acercamiento detectado\",\"faceDistanceMessage\":\"Evita estar muy cerca mientras se establece la conexión.\",\"multipleFacesTitle\":\"Se detectaron varios rostros\",\"multipleFacesMessage\":\"Asegúrese que solo haya un solo rostro al frente de la cámara al conectarse.\",\"clientErrorTitle\":\"Problema de conexión\",\"clientErrorMessage\":\"No pudimos validar la información. Por favor revisa tu conexión a internet.\",\"serverErrorTitle\":\"Problema técnico\",\"serverErrorMessage\":\"Ocurrió un inconveniente procesando tu solicitud. Por favor inténtalo nuevamente más tarde.\",\"landscapeTitle\":\"Orientación horizontal (Landscape) no soportado\",\"landscapeMessage\":\"Rote su dispositivo en orientación vertical (Portrait)\",\"portraitMessage\":\"Asegúrese que su dispositivo permanezca en posición vertical (Portrait) mientras se verifica.\",\"tryAgain\":\"Reintentar\"},\"branding\":{\"logo\":{\"alt\":\"Logo de marca\"}}}\""
     },
     {
       "filePath": "\/Users\/valdecillo\/.codex\/worktrees\/reverification-20261215\/iOS_become_sdk\/sdk\/BDIdentityVerification\/Presentation\/UI\/SelfieCaptureAmplify\/View\/LivenessAmplify\/AmplifyFaceLivenessView.swift",
@@ -17576,497 +17604,497 @@
       "value": "false"
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 640,
       "length": 18,
       "value": "\"colorPrimaryBlue\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 786,
       "length": 11,
       "value": "\"grayLigth\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 923,
       "length": 10,
       "value": "\"grayText\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1069,
       "length": 15,
       "value": "\"grayTextLight\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1337,
       "length": 21,
       "value": "\"CapturePhoto150x150\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1504,
       "length": 20,
       "value": "\"CaptureStop150x150\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1672,
       "length": 21,
       "value": "\"CaptureVideo150x150\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1837,
       "length": 19,
       "value": "\"FlipCamera150x150\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2002,
       "length": 20,
       "value": "\"MovieSelector72x72\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2168,
       "length": 20,
       "value": "\"PhotoSelector72x72\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2314,
       "length": 10,
       "value": "\"arrownex\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2469,
       "length": 20,
       "value": "\"back_camera613x613\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2638,
       "length": 22,
       "value": "\"back_document557x868\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2799,
       "length": 17,
       "value": "\"back_icon106x75\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 2962,
       "length": 21,
       "value": "\"back_icon_dark34x28\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 3131,
       "length": 22,
       "value": "\"back_icon_white35x25\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 3296,
       "length": 19,
       "value": "\"become_img865x266\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 3462,
       "length": 21,
       "value": "\"border_image405x405\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 3624,
       "length": 18,
       "value": "\"camera_icon29x26\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 3772,
       "length": 12,
       "value": "\"capturebtn\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 3927,
       "length": 20,
       "value": "\"close__icon_w78x78\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 4086,
       "length": 17,
       "value": "\"close_list78x78\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 4245,
       "length": 19,
       "value": "\"dni_icon_btn50x50\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 4423,
       "length": 27,
       "value": "\"document_reference160x251\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 4618,
       "length": 32,
       "value": "\"document_reference_back159x251\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 4787,
       "length": 16,
       "value": "\"down_icon20x11\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 4951,
       "length": 22,
       "value": "\"driver_icon_btn49x49\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 5099,
       "length": 13,
       "value": "\"error_image\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 5249,
       "length": 16,
       "value": "\"face_reference\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 5413,
       "length": 22,
       "value": "\"finger_capture_error\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 5563,
       "length": 14,
       "value": "\"finger_image\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 5718,
       "length": 18,
       "value": "\"galery_icon32x31\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 5868,
       "length": 13,
       "value": "\"icon865x266\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 6022,
       "length": 18,
       "value": "\"icon_become17x20\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 6182,
       "length": 19,
       "value": "\"icon_cancel_black\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 6351,
       "length": 23,
       "value": "\"icon_d_license249x207\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 6529,
       "length": 26,
       "value": "\"icon_d_license249x207_en\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 6694,
       "length": 17,
       "value": "\"icon_dni272x208\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 6855,
       "length": 20,
       "value": "\"icon_dni272x208_en\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 7036,
       "length": 28,
       "value": "\"icon_identification311x182\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 7213,
       "length": 22,
       "value": "\"icon_passport167x205\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 7389,
       "length": 25,
       "value": "\"icon_passport167x205_en\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 7551,
       "length": 16,
       "value": "\"log_out339x337\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 7719,
       "length": 24,
       "value": "\"passport_icon_btn49x49\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 7902,
       "length": 27,
       "value": "\"passport_reference251x291\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 8103,
       "length": 35,
       "value": "\"reference_capture_document135x227\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 8312,
       "length": 35,
       "value": "\"reference_capture_passport227x265\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 8515,
       "length": 32,
       "value": "\"reference_document_back134x227\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 8688,
       "length": 18,
       "value": "\"reload_icon17x19\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 8858,
       "length": 24,
       "value": "\"reload_icon_white25x26\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 9026,
       "length": 20,
       "value": "\"sdk_intro_identity\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 9188,
       "length": 19,
       "value": "\"sdk_loader_arrows\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 9345,
       "length": 17,
       "value": "\"sdk_loader_ring\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 9491,
       "length": 12,
       "value": "\"selfie_cap\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 9634,
       "length": 13,
       "value": "\"selfie_mask\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 9790,
       "length": 19,
       "value": "\"selfie_sunglasses\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 9952,
       "length": 19,
       "value": "\"start_bar1300x127\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 10119,
       "length": 22,
       "value": "\"start_bar1300x127_en\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 10301,
       "length": 28,
       "value": "\"succes_upload_image333x369\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 10466,
       "length": 16,
       "value": "\"undo_icon35x25\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 10635,
       "length": 25,
       "value": "\"undraw_finish-line_auqi\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 10806,
       "length": 21,
       "value": "\"undraw_warning_qn4r\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 10970,
       "length": 19,
       "value": "\"video_icon126x249\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 11136,
       "length": 22,
       "value": "\"web_intro_document_0\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 11305,
       "length": 22,
       "value": "\"web_intro_document_1\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 11474,
       "length": 22,
       "value": "\"web_intro_document_2\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 11639,
       "length": 20,
       "value": "\"web_intro_selfie_0\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 11802,
       "length": 20,
       "value": "\"web_intro_selfie_1\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 11965,
       "length": 20,
       "value": "\"web_intro_selfie_2\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 12128,
       "length": 20,
       "value": "\"web_intro_selfie_3\""
     },
     {
-      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc8-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/valdecillo\/Development\/Become\/.become_runtime\/blinkid-rc9-20261221\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/BDIdentityVerification_PROD\/IntermediateBuildFilesPath\/BDIdentityVerification.build\/Release-iphoneos\/BDIdentityVerification.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 12291,
       "length": 20,

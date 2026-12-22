@@ -6,6 +6,18 @@ Los títulos, instrucciones, consentimiento, selección de país y documento, in
 
 Los archivos locales son opcionales para las instrucciones de captura, prueba de vida y mensajes de carga o conexión que se describen aquí. Agrega únicamente las claves que quieras personalizar. Si conservas personalizaciones locales antiguas del recorrido, revísalas para evitar que impidan aplicar cambios posteriores del contrato.
 
+## Bienvenida y revisión
+
+A partir de `5.3.5-rc.9`, revisa estos textos en la configuración de tu contrato. Las etapas visibles dependen del recorrido que inicie la aplicación.
+
+| Pantalla | Textos del contrato |
+| --- | --- |
+| Bienvenida | `intro.title`, `intro.header.description`, `intro.header.reminder`, `intro.cta` e `intro.ctaAriaLabel` |
+| Etapas | `intro.journey.document.title` e `intro.journey.document.description` para el documento. Usa el mismo formato para las demás etapas configuradas. |
+| Privacidad | `intro.privacyNotice` si el aviso está habilitado. Este enlace es independiente de la aceptación de la política. |
+| Documento | `documentType.subtitle`, `documentType.documentNumberLabel`, `documentType.nationalIdTypeLabel` y `documentType.nationalIdTypePlaceholder` cuando se soliciten esos datos. |
+| Revisión de la selfie | `liveness.review.validating` mientras se valida la foto. |
+
 ## Política de tratamiento de datos
 
 Desde `5.3.5-rc.7`, la política admite títulos, listas, énfasis, enlaces y tablas en Markdown. Si necesitas adaptar el texto de tu aplicación, incluye únicamente las claves necesarias en el archivo `Localizable.strings` de cada idioma. Las claves locales tienen prioridad sobre los textos del contrato.
