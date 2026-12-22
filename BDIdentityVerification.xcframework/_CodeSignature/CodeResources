@@ -51,11 +51,11 @@
 		</data>
 		<key>ios-arm64/BDIdentityVerification.framework/Assets.car</key>
 		<data>
-		hQDdxrozeoNO4XKU++QeR0ReXuI=
+		Xt5Np08LZTrjVGQm0q2q81BcqW8=
 		</data>
 		<key>ios-arm64/BDIdentityVerification.framework/BDIdentityVerification</key>
 		<data>
-		36oSwwBI32IbdgNUbWRlo1FHsyE=
+		xMHicwzivz/TNTw1l+0KwC9jQwA=
 		</data>
 		<key>ios-arm64/BDIdentityVerification.framework/Fonts/Inter.ttf</key>
 		<data>
@@ -111,7 +111,7 @@
 		</data>
 		<key>ios-arm64/BDIdentityVerification.framework/Modules/BDIdentityVerification.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		/Ec+hG7LujwRP2nenh5OEW+MR2M=
+		PYZRyytw8+B5KQJhqeaRDEGn7Jg=
 		</data>
 		<key>ios-arm64/BDIdentityVerification.framework/Modules/BDIdentityVerification.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -227,11 +227,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BDIdentityVerification.framework/Assets.car</key>
 		<data>
-		hQDdxrozeoNO4XKU++QeR0ReXuI=
+		Xt5Np08LZTrjVGQm0q2q81BcqW8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BDIdentityVerification.framework/BDIdentityVerification</key>
 		<data>
-		QSFxRploiQYk42pdmn7TxLk1/04=
+		LMPQCmeYB8pQ3BViCiA43WcDZtM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BDIdentityVerification.framework/Fonts/Inter.ttf</key>
 		<data>
@@ -287,7 +287,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BDIdentityVerification.framework/Modules/BDIdentityVerification.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		YGuYYZFkeFyx3goaGY6m5Xy2HSE=
+		NozqGqoKfplNB6eZ0SuhqQbGpRE=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BDIdentityVerification.framework/Modules/BDIdentityVerification.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -303,7 +303,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BDIdentityVerification.framework/Modules/BDIdentityVerification.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		YGuYYZFkeFyx3goaGY6m5Xy2HSE=
+		NozqGqoKfplNB6eZ0SuhqQbGpRE=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BDIdentityVerification.framework/Modules/BDIdentityVerification.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -327,7 +327,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/BDIdentityVerification.framework/_CodeSignature/CodeResources</key>
 		<data>
-		wtVzvrKkC3HeUR7qg+Rqw5z3E6Y=
+		wO0rIlhdZ9NPBSNy5KpPKus2K2I=
 		</data>
 		<key>ios-arm64_x86_64-simulator/BDIdentityVerification.framework/amplifyconfiguration.json</key>
 		<data>
@@ -455,14 +455,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			07JVKcvV7JlnicJw9Vh6bBNt4Yng2zpO7c+so0YzL9Q=
+			hTMoyNbl5KHKkGfqcokV6xx7UbYU2iumI3yB8hXMw+U=
 			</data>
 		</dict>
 		<key>ios-arm64/BDIdentityVerification.framework/BDIdentityVerification</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			U35SD4TePqRFKHvPZA0dAGIUed7vXGPd0RFr2GCKOG8=
+			P6+dKyJL6W5zYuu5JISNHpfjVjJwU/ZPqqhtJ1I0WQM=
 			</data>
 		</dict>
 		<key>ios-arm64/BDIdentityVerification.framework/Fonts/Inter.ttf</key>
@@ -560,7 +560,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YvvvMOnmIyQJ/aJGkF9ue08kTqRp2NVG9T5+/HAOimo=
+			Kaht0LzAlA6qKsYCsRQFr8UomeK09fLL58pdk5pjerk=
 			</data>
 		</dict>
 		<key>ios-arm64/BDIdentityVerification.framework/Modules/BDIdentityVerification.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -736,14 +736,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			07JVKcvV7JlnicJw9Vh6bBNt4Yng2zpO7c+so0YzL9Q=
+			hTMoyNbl5KHKkGfqcokV6xx7UbYU2iumI3yB8hXMw+U=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BDIdentityVerification.framework/BDIdentityVerification</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fX+/IrXufx0bpRuSEgpJxKWITOsbkEiyYOyOPgxqxHQ=
+			19GkpvtgoMoWNW85/GzJKqq1gSHDk4VHww6k4k4U94Y=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BDIdentityVerification.framework/Fonts/Inter.ttf</key>
@@ -841,7 +841,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			vLI5zQZz4IEnijQQ2g/O7q12PzmVxbmNArKWWFnxvbg=
+			tt7tHAND0uh9cRWFNl5KwWFFh8q8cgtuzO+L7gG3kHI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BDIdentityVerification.framework/Modules/BDIdentityVerification.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -869,7 +869,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			vLI5zQZz4IEnijQQ2g/O7q12PzmVxbmNArKWWFnxvbg=
+			tt7tHAND0uh9cRWFNl5KwWFFh8q8cgtuzO+L7gG3kHI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BDIdentityVerification.framework/Modules/BDIdentityVerification.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -911,7 +911,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Wk39JLVXzEqlsosU/HH0KrvLGmVra6kachJAL1grIXY=
+			aGkrT5ppwz2slLsUY+BVcuRVhfGifNSdtXbZzX7/iBQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/BDIdentityVerification.framework/amplifyconfiguration.json</key>
