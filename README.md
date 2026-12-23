@@ -84,7 +84,8 @@ Esta entrega recomienda la firma con JWT. La firma con credenciales permanece di
 | `contractId` | Argumento requerido | Identificador del contrato asignado a tu integración. |
 | `clienId`, `clientSecret` | Solo firma deprecada | Se conservan para integraciones existentes. Para nuevas integraciones, utiliza `jwt`. |
 | `userId` | Argumento requerido | Identificador del usuario. Debe estar informado en autenticación; onboarding también admite una cadena vacía. |
-| `documenTypes` | Argumento requerido | Tipos de documento: `.DNI`, `.PASSPORT`, `.DRIVERLICENSE`. Una lista vacía utiliza los tipos disponibles para el contrato. |
+| `docType` | Argumento de la firma con texto | Acepta `national-id`, `passport` y `driving-license`, separados por comas. Usa `nil` para dejar la elección al contrato. |
+| `documenTypes` | Argumento de la firma con lista | Tipos de documento: `.DNI`, `.PASSPORT`, `.DRIVERLICENSE`. Una lista vacía utiliza los tipos disponibles para el contrato. |
 | `flow` | `.Onboarding` | Selecciona onboarding o autenticación. |
 | `performVerificationCheck` | `true` | Espera el resultado final de onboarding. Con `false`, entrega la confirmación de creación del proceso. |
 | `pollingMaxAttempts` | `0` | Máximo de consultas del resultado. Con `0`, la espera no tiene límite de intentos. |
@@ -104,7 +105,48 @@ Si necesitas limitar la espera del resultado final, asigna un `pollingMaxAttempt
 
 El contrato define los pasos disponibles, la apariencia, el logo y los textos del recorrido. La app elige el modo claro, oscuro o del sistema mediante `themeMode`. `BDIVConfig` no modifica los colores, el logo ni los textos del recorrido.
 
-La lista de documentos de la app se combina con los tipos disponibles para el contrato. Si no hay coincidencias, se utiliza la lista del contrato. Un único tipo de documento también se presenta para confirmación. La SDK solicita los lados requeridos para cada documento; los flujos que solo piden documentos no requieren una captura facial.
+### Selección de país y documento
+
+Elige una de las dos firmas de `BDIVConfig`. Usa `documenTypes` para una lista de valores de Swift o `docType` para una cadena de texto. Este ejemplo inicia el registro con Colombia y documento nacional de identidad.
+
+```swift
+let config = BDIVConfig(
+    jwt: "TU_JWT_DE_CREACION",
+    contractId: "TU_CONTRACT_ID",
+    country: "CO",
+    docType: "national-id",
+    userId: "TU_USER_ID"
+)
+```
+
+Cada selector se resuelve por separado. Si el contrato admite todas las opciones del ejemplo y no exige datos adicionales, el recorrido cambia así.
+
+| `country` | `docType` | Selección que verá la persona |
+| --- | --- | --- |
+| `"CO"` | `"national-id"` | Ninguna de las dos |
+| `"CO,US"` | `"national-id"` | País |
+| `"CO"` | `"national-id,passport"` | Tipo de documento |
+| `"CO,US"` | `"national-id,passport"` | País y tipo de documento |
+
+La SDK descarta duplicados y contrasta las opciones con el contrato. Si ningún documento coincide, ofrece los tipos permitidos por el contrato. Para Estados Unidos, indica también el estado en `state` (por ejemplo, `"CA"`). Si falta el estado o el contrato exige un número de documento o subtipo que no enviaste en `documentNumber` o `nationalIdType`, la pantalla correspondiente permanece visible.
+
+Omitir los selectores conserva los demás pasos exigidos por el contrato, incluida la aceptación de la política cuando corresponda. La SDK solicita las caras requeridas del documento. Un flujo exclusivamente documental termina sin captura facial.
+
+### Personalización desde el Dashboard
+
+| Sección | Qué puedes configurar |
+| --- | --- |
+| Textos | Títulos, instrucciones y etiquetas de botones por pantalla e idioma. La política de tratamiento de datos admite [formato Markdown](LOCALIZACION.md). |
+| Marca (Branding) | Logo e ilustraciones de las guías y de la confirmación de salida. Los logos horizontales conservan sus proporciones. |
+| Tema | Colores para modo claro y oscuro, rellenos sólidos o degradados y sombras. Si el relleno es inválido, se usa el color del tema. |
+| Componentes | Indicador de pasos y disposición adaptable, horizontal o vertical de los botones. |
+| Interfaz (UI) | Escala de textos e imágenes y presentación de las listas y las guías de captura. |
+
+El indicador predeterminado usa segmentos. También puedes elegir números, puntos o una barra de progreso, ubicarlo en el pie o encima o debajo del encabezado, cambiar su alineación y elegir ancho compacto o completo. El total se ajusta a las etapas visibles. Los puntos y la barra excluyen la bienvenida y el resultado.
+
+Las guías de documento y selfie permiten silenciar las instrucciones de voz. Si el contrato habilita la validación de holograma y solicita repetirla, toma una foto nueva. Al alcanzar el límite de intentos, la revisión puede continuar sin otra validación de holograma. La app no necesita enviar un contador de reintentos.
+
+### Carga y localización
 
 La pantalla de carga permanece visible hasta que el primer paso está listo. Su color inicial toma el color de énfasis de la app (`AccentColor` o el tinte heredado).
 
@@ -114,11 +156,11 @@ Los textos asignados al contrato se aplican sin agregar archivos de traducción 
 
 ## Recibir resultados y manejar la cancelación
 
-Desde `5.3.5-rc.9`, la bienvenida adapta el logo, los textos y las etapas al contrato. El aviso de privacidad se puede consultar sin abandonar el paso actual. Su lectura es independiente de la aceptación de la política de tratamiento de datos. Consulta las [opciones de localización](LOCALIZACION.md#bienvenida-y-revisión).
+Desde `5.3.5`, la bienvenida adapta el logo, los textos y las etapas al contrato. El aviso de privacidad se puede consultar sin abandonar el paso actual. Su lectura es independiente de la aceptación de la política de tratamiento de datos. Consulta las [opciones de localización](LOCALIZACION.md#bienvenida-y-revisión).
 
 El orden de las acciones en las pantallas sigue la configuración de la aplicación. Los diálogos de confirmación conservan su propio orden.
 
-Desde `5.3.5-rc.8`, al completar el último paso requerido del registro, la SDK envía la información automáticamente. Ya no solicita pulsar «Enviar información» ni «Siguiente». Cuando recibas la respuesta, muestra en tu aplicación el estado correspondiente.
+Desde `5.3.5`, al completar el último paso requerido del registro, la SDK envía la información automáticamente. Ya no solicita pulsar «Enviar información» ni «Siguiente». Cuando recibas la respuesta, muestra en tu aplicación el estado correspondiente.
 
 Si activaste `performVerificationCheck`, la SDK espera el resultado según los límites configurados. Si lo desactivaste, la respuesta de creación indica que se recibió la solicitud. El registro aún puede estar en proceso. Ante una falla recuperable, la persona conserva la opción de reintentar.
 
