@@ -1,5 +1,35 @@
 # Cambios de la SDK
 
+## 5.3.5 — 2026-12-23
+
+### Novedades
+
+- La aplicación puede indicar el país y el tipo de documento al iniciar la verificación. Se omite cada selector cuando hay una sola opción válida y los datos están completos.
+- Los mensajes de error de envío y consulta incluyen una referencia de soporte disponible en error.supportCode cuando la aplicación recibe el error.
+- El pie de pantalla muestra la versión instalada junto a Powered by Become Digital.
+- Se admiten ilustraciones personalizadas en la guía de documento, la guía de selfie y la confirmación de salida.
+- Las guías de captura de documento y selfie pueden reproducir instrucciones de voz. La persona puede silenciarlas.
+
+### Cambios
+
+- Se amplían las opciones de personalización de textos, colores y botones.
+- Si falla la validación del holograma, se pide una nueva foto en cada reintento hasta alcanzar el límite configurado.
+- La política de tratamiento de datos conserva el formato de los títulos, las listas y los enlaces. Se ajustan los espacios de las pantallas según la configuración.
+- Al completar el registro, la información se envía automáticamente. La aplicación recibe la respuesta sin pedir otra confirmación y conserva la consulta de resultados cuando está activada.
+- Durante la validación del documento y la selfie, el envío y la consulta, el indicador y el mensaje se centran entre el logo y el pie de pantalla.
+- La bienvenida presenta las etapas del flujo configurado y permite mostrar un aviso de privacidad independiente de la aceptación de la política de tratamiento de datos.
+- Se ajustaron los textos y el orden de los botones en las pantallas de selección, captura, revisión y envío según la personalización de la aplicación.
+- El indicador de progreso respeta el orden de las etapas y admite segmentos, puntos, números o barra de progreso. Se ajustan su posición, ancho y alineación según la configuración.
+
+### Correcciones
+
+- En la reverificación se comprueba la identidad antes de abrir la cámara y se permite repetir la selfie si la comparación falla.
+- Al revisar el reverso se muestra «Lado posterior».
+- Al repetir una captura se descarta el aviso anterior. La validación de la selfie diferencia un rechazo de una interrupción del servicio.
+- Al volver a la pantalla de envío, la solicitud en curso continúa sin iniciarse de nuevo. Si se permite reintentar, la persona puede hacerlo desde el mensaje de error.
+- Los logos horizontales conservan sus proporciones y los títulos de la bienvenida se muestran sin duplicaciones.
+- Al borrar una opción de presentación se recupera el estilo predeterminado. Las configuraciones anteriores de listas y posición del indicador conservan su presentación.
+
 ## 5.3.5-rc.10 — 2026-12-22
 
 ### Novedades
