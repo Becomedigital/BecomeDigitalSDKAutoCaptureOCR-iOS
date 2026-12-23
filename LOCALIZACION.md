@@ -6,6 +6,29 @@ Los títulos, instrucciones, consentimiento, selección de país y documento, in
 
 Los archivos locales son opcionales para las instrucciones de captura, prueba de vida y mensajes de carga o conexión que se describen aquí. Agrega únicamente las claves que quieras personalizar. Si conservas personalizaciones locales antiguas del recorrido, revísalas para evitar que impidan aplicar cambios posteriores del contrato.
 
+## Bienvenida y revisión
+
+A partir de `5.3.5-rc.9`, revisa estos textos en la configuración de tu contrato. Las etapas visibles dependen del recorrido que inicie la aplicación.
+
+| Pantalla | Textos del contrato |
+| --- | --- |
+| Bienvenida | `intro.title`, `intro.header.description`, `intro.header.reminder`, `intro.cta` e `intro.ctaAriaLabel` |
+| Etapas | `intro.journey.document.title` e `intro.journey.document.description` para el documento. Usa el mismo formato para las demás etapas configuradas. |
+| Privacidad | `intro.privacyNotice` si el aviso está habilitado. Este enlace es independiente de la aceptación de la política. |
+| Documento | `documentType.subtitle`, `documentType.documentNumberLabel`, `documentType.nationalIdTypeLabel` y `documentType.nationalIdTypePlaceholder` cuando se soliciten esos datos. |
+| Revisión de la selfie | `liveness.review.validating` mientras se valida la foto. |
+
+## Política de tratamiento de datos
+
+Desde `5.3.5-rc.7`, la política admite títulos, listas, énfasis, enlaces y tablas en Markdown. Si necesitas adaptar el texto de tu aplicación, incluye únicamente las claves necesarias en el archivo `Localizable.strings` de cada idioma. Las claves locales tienen prioridad sobre los textos del contrato.
+
+| Clave | Uso |
+| --- | --- |
+| `atdp.policy` | Texto completo de la política. También se admite la clave anterior `atdp.markdown`. |
+| `atdp.shortPolicy` | Resumen para la presentación en ventana. Conserva un enlace como `[Consultar la política](#atdp)` para abrir el contenido completo. |
+
+Si el resumen no incluye el enlace, se muestra directamente la política completa. Con aceptación obligatoria, la persona debe marcar la casilla para continuar. Al cambiar una política, comprueba en cada idioma el formato del texto y que el enlace permita consultarla.
+
 ## Claves admitidas
 
 | Función | Prefijo de las claves |
@@ -43,6 +66,8 @@ Vuelve a la [guía de integración](README.md).
 Copia solo las entradas que vayas a personalizar. Conserva los marcadores de formato y los saltos de línea.
 
 ### Carga, progreso y conexión
+
+En `5.3.5-rc.8`, el indicador y el mensaje de progreso se muestran centrados entre el encabezado y el pie. Usa mensajes breves para facilitar la lectura en pantallas pequeñas. En `text_info_upload`, conserva `%d%%` para mostrar el porcentaje de envío.
 
 | Clave | Valor de referencia en español |
 | --- | --- |
