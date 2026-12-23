@@ -8,7 +8,7 @@ Los archivos locales son opcionales para las instrucciones de captura, prueba de
 
 ## Bienvenida y revisión
 
-A partir de `5.3.5-rc.9`, revisa estos textos en la configuración de tu contrato. Las etapas visibles dependen del recorrido que inicie la aplicación.
+A partir de `5.3.5`, revisa estos textos en la configuración de tu contrato. Las etapas visibles dependen del recorrido que inicie la aplicación.
 
 | Pantalla | Textos del contrato |
 | --- | --- |
@@ -20,7 +20,7 @@ A partir de `5.3.5-rc.9`, revisa estos textos en la configuración de tu contrat
 
 ## Política de tratamiento de datos
 
-Desde `5.3.5-rc.7`, la política admite títulos, listas, énfasis, enlaces y tablas en Markdown. Si necesitas adaptar el texto de tu aplicación, incluye únicamente las claves necesarias en el archivo `Localizable.strings` de cada idioma. Las claves locales tienen prioridad sobre los textos del contrato.
+Desde `5.3.5`, la política admite títulos, listas, énfasis, enlaces y tablas en Markdown. Si necesitas adaptar el texto de tu aplicación, incluye únicamente las claves necesarias en el archivo `Localizable.strings` de cada idioma. Las claves locales tienen prioridad sobre los textos del contrato.
 
 | Clave | Uso |
 | --- | --- |
@@ -67,7 +67,7 @@ Copia solo las entradas que vayas a personalizar. Conserva los marcadores de for
 
 ### Carga, progreso y conexión
 
-En `5.3.5-rc.8`, el indicador y el mensaje de progreso se muestran centrados entre el encabezado y el pie. Usa mensajes breves para facilitar la lectura en pantallas pequeñas. En `text_info_upload`, conserva `%d%%` para mostrar el porcentaje de envío.
+En `5.3.5`, el indicador y el mensaje de progreso se muestran centrados entre el encabezado y el pie. Usa mensajes breves para facilitar la lectura en pantallas pequeñas. En `text_info_upload`, conserva `%d%%` para mostrar el porcentaje de envío.
 
 | Clave | Valor de referencia en español |
 | --- | --- |
