@@ -1,8 +1,8 @@
 {
-  "version": "5.3.6-rc.1",
+  "version": "5.3.6",
   "date": "2026-12-23",
-  "candidate": "",
-  "functional_validation": false,
+  "candidate": "5.3.6-rc.1",
+  "functional_validation": true,
   "inputs": {
     "BDIdentityVerification.xcframework": "0279da69d5979787b5ac182e7761dba9242cab9eface9c0e7a1e015c7263dba2",
     "integration_sha256": "50c4f37e5625b9a6726d684f55b48117eb8587db21f98274109134f92144d5bc"
