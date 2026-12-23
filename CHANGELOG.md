@@ -1,5 +1,11 @@
 # Cambios de la SDK
 
+## 5.3.6-rc.1 — 2026-12-23
+
+### Correcciones
+
+- La verificación puede iniciar cuando el contrato no especifica si la imagen del documento se entrega recortada.
+
 ## 5.3.5 — 2026-12-23
 
 ### Novedades
